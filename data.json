@@ -1,0 +1,6332 @@
+{
+  "months": [
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "dates": [
+    "2026-04-01",
+    "2026-04-02",
+    "2026-04-03",
+    "2026-04-04",
+    "2026-04-05",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-10",
+    "2026-04-16",
+    "2026-04-17",
+    "2026-04-18",
+    "2026-04-19",
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24",
+    "2026-04-25",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-01",
+    "2026-05-02",
+    "2026-05-03",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-05-09",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-16",
+    "2026-05-17",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-23",
+    "2026-05-25",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-05-30",
+    "2026-06-02",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-06",
+    "2026-06-07",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12",
+    "2026-06-13",
+    "2026-06-15",
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-19",
+    "2026-06-20",
+    "2026-06-21",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25"
+  ],
+  "services": [
+    "Amp/SP.",
+    "Ant.Seg.",
+    "Anterior Segment Photo",
+    "AutoR",
+    "Autorefraction",
+    "CCT",
+    "CCT (Casia2)",
+    "CCT (NT-53P)",
+    "Checkup4",
+    "Color",
+    "Color vision",
+    "Color vision 15 Hue",
+    "Confoscan",
+    "Contact lens clinic",
+    "Contrast",
+    "DIMS",
+    "Dilate",
+    "Doctor",
+    "EOG",
+    "ERG",
+    "FAF 200degrees",
+    "FFA 200degrees",
+    "FFA HRA",
+    "FFA+ICG",
+    "FFA+ICG HRA",
+    "Flare cell",
+    "Fundus / FAF 200degrees",
+    "Fundus 200 degrees",
+    "Fundus 45degrees",
+    "HRT III",
+    "HVF",
+    "HVF01",
+    "HVF02",
+    "HVF03",
+    "HVF04",
+    "HVF05",
+    "Hesschart",
+    "High Res.",
+    "IOL (A-Scan)",
+    "IOLMaster",
+    "IR+Red free+FAF HRA",
+    "K",
+    "Keratograph",
+    "Kinetic",
+    "Lancaster",
+    "Lipiview",
+    "MAIA",
+    "Muscle clinic",
+    "OCT (Cirrus)",
+    "OCT Macula/Disc",
+    "OCT01",
+    "OCTA",
+    "PREPARE 2",
+    "Pentacam",
+    "Red glass",
+    "S-cone ERG",
+    "SSo",
+    "Sensory",
+    "Stereo Disc",
+    "Stereo ที่ไกล",
+    "Sweep VEP",
+    "U/S(B-Scan)",
+    "VA Picture",
+    "VA picture",
+    "VA รถนั่ง",
+    "VA/NCT",
+    "VAรถนั่ง",
+    "VEP",
+    "VF เล็ก",
+    "iol",
+    "mfERG",
+    "print ผลไปโรงพยาบาลอื่น",
+    "refraction clinic",
+    "ขนาดแว่นเดิม",
+    "คำนวณToric",
+    "ตรวจ ก.พ.",
+    "ตรวจสุขภาพชั้น 4",
+    "ตรวจสุขภาพนักศีกษา",
+    "ตรวจสุขภาพนักศีกษาPN",
+    "ตรวจสุขภาพประกันสังคม",
+    "ถ่ายภาพนิ่ง/VDO",
+    "ลองแว่น",
+    "ลองแว่น prism",
+    "อาชีวอนามัย",
+    "โครงการวิจัยถ่ายภาพ",
+    "โครงการแว่น stainless",
+    "โครงการแว่นตาฟรี"
+  ],
+  "machine_categories": [
+    "VA/NCT",
+    "HVF",
+    "IOL",
+    "OCT"
+  ],
+  "daily_service_counts": [
+    {
+      "date": "2026-04-01",
+      "services": {
+        "Amp/SP.": 1,
+        "Ant.Seg.": 3,
+        "AutoR": 41,
+        "Autorefraction": 70,
+        "CCT": 4,
+        "CCT (Casia2)": 14,
+        "CCT (NT-53P)": 2,
+        "Checkup4": 1,
+        "Color": 2,
+        "Color vision": 17,
+        "Confoscan": 5,
+        "HVF": 1,
+        "HVF01": 21,
+        "HVF02": 18,
+        "HVF03": 18,
+        "HVF04": 15,
+        "HVF05": 10,
+        "High Res.": 1,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 34,
+        "K": 48,
+        "Keratograph": 1,
+        "Kinetic": 2,
+        "Lancaster": 1,
+        "OCT (Cirrus)": 104,
+        "Pentacam": 1,
+        "Red glass": 7,
+        "Sensory": 7,
+        "U/S(B-Scan)": 2,
+        "VA Picture": 14,
+        "VA picture": 6,
+        "VA รถนั่ง": 66,
+        "VA/NCT": 602,
+        "VF เล็ก": 8,
+        "iol": 1,
+        "refraction clinic": 3,
+        "ขนาดแว่นเดิม": 9,
+        "คำนวณToric": 6,
+        "ลองแว่น": 25,
+        "อาชีวอนามัย": 2
+      },
+      "total": 1194
+    },
+    {
+      "date": "2026-04-02",
+      "services": {
+        "Amp/SP.": 1,
+        "Ant.Seg.": 2,
+        "AutoR": 54,
+        "Autorefraction": 57,
+        "CCT": 3,
+        "CCT (Casia2)": 6,
+        "CCT (NT-53P)": 2,
+        "Checkup4": 5,
+        "Color": 6,
+        "Color vision": 3,
+        "Confoscan": 5,
+        "HRT III": 1,
+        "HVF01": 14,
+        "HVF02": 12,
+        "HVF03": 10,
+        "HVF04": 8,
+        "HVF05": 8,
+        "High Res.": 1,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 30,
+        "K": 40,
+        "Keratograph": 2,
+        "OCT (Cirrus)": 69,
+        "Pentacam": 2,
+        "Red glass": 2,
+        "SSo": 2,
+        "Sensory": 3,
+        "U/S(B-Scan)": 1,
+        "VA picture": 2,
+        "VA รถนั่ง": 64,
+        "VA/NCT": 639,
+        "VF เล็ก": 2,
+        "iol": 1,
+        "ขนาดแว่นเดิม": 7,
+        "คำนวณToric": 7,
+        "ลองแว่น": 24,
+        "อาชีวอนามัย": 11
+      },
+      "total": 1107
+    },
+    {
+      "date": "2026-04-03",
+      "services": {
+        "Ant.Seg.": 3,
+        "AutoR": 69,
+        "Autorefraction": 41,
+        "CCT": 8,
+        "CCT (Casia2)": 4,
+        "CCT (NT-53P)": 5,
+        "Color": 6,
+        "Color vision": 3,
+        "Confoscan": 3,
+        "ERG": 1,
+        "HVF01": 11,
+        "HVF02": 14,
+        "HVF03": 11,
+        "HVF04": 12,
+        "HVF05": 10,
+        "High Res.": 1,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 31,
+        "K": 29,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 73,
+        "Sensory": 3,
+        "U/S(B-Scan)": 2,
+        "VA picture": 5,
+        "VA รถนั่ง": 53,
+        "VA/NCT": 494,
+        "VEP": 1,
+        "VF เล็ก": 2,
+        "iol": 4,
+        "ขนาดแว่นเดิม": 3,
+        "คำนวณToric": 4,
+        "ลองแว่น": 8,
+        "อาชีวอนามัย": 10
+      },
+      "total": 927
+    },
+    {
+      "date": "2026-04-04",
+      "services": {
+        "Amp/SP.": 1,
+        "AutoR": 1,
+        "Autorefraction": 31,
+        "CCT (Casia2)": 8,
+        "CCT (NT-53P)": 4,
+        "Color vision": 1,
+        "Confoscan": 6,
+        "HVF": 7,
+        "HVF01": 8,
+        "HVF02": 9,
+        "HVF03": 9,
+        "HVF04": 8,
+        "HVF05": 8,
+        "IOLMaster": 21,
+        "K": 25,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 68,
+        "Red glass": 1,
+        "Sensory": 3,
+        "VA Picture": 1,
+        "VA picture": 1,
+        "VA รถนั่ง": 42,
+        "VA/NCT": 352,
+        "VF เล็ก": 2,
+        "iol": 1,
+        "คำนวณToric": 10,
+        "ลองแว่น": 5
+      },
+      "total": 634
+    },
+    {
+      "date": "2026-04-05",
+      "services": {
+        "AutoR": 3,
+        "Autorefraction": 6,
+        "CCT (NT-53P)": 2,
+        "IOLMaster": 2,
+        "K": 2,
+        "OCT (Cirrus)": 5,
+        "VA รถนั่ง": 1,
+        "VA/NCT": 64,
+        "ขนาดแว่นเดิม": 1,
+        "ลองแว่น": 4
+      },
+      "total": 90
+    },
+    {
+      "date": "2026-04-07",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 70,
+        "Autorefraction": 41,
+        "CCT": 12,
+        "CCT (Casia2)": 16,
+        "CCT (NT-53P)": 3,
+        "Checkup4": 1,
+        "Color": 1,
+        "Color vision": 4,
+        "Confoscan": 11,
+        "ERG": 3,
+        "HRT III": 1,
+        "HVF01": 15,
+        "HVF02": 17,
+        "HVF03": 12,
+        "HVF04": 13,
+        "HVF05": 10,
+        "High Res.": 1,
+        "IOLMaster": 34,
+        "K": 53,
+        "Keratograph": 2,
+        "OCT (Cirrus)": 82,
+        "Pentacam": 3,
+        "Sensory": 1,
+        "Stereo ที่ไกล": 1,
+        "Sweep VEP": 1,
+        "U/S(B-Scan)": 2,
+        "VA picture": 2,
+        "VA รถนั่ง": 81,
+        "VA/NCT": 599,
+        "VEP": 2,
+        "VF เล็ก": 2,
+        "iol": 1,
+        "mfERG": 1,
+        "ขนาดแว่นเดิม": 5,
+        "คำนวณToric": 11,
+        "ลองแว่น": 18,
+        "อาชีวอนามัย": 1
+      },
+      "total": 1134
+    },
+    {
+      "date": "2026-04-08",
+      "services": {
+        "Ant.Seg.": 2,
+        "AutoR": 113,
+        "Autorefraction": 48,
+        "CCT": 6,
+        "CCT (Casia2)": 12,
+        "CCT (NT-53P)": 1,
+        "Checkup4": 7,
+        "Color": 15,
+        "Color vision": 8,
+        "Confoscan": 6,
+        "ERG": 1,
+        "HRT III": 1,
+        "HVF": 4,
+        "HVF01": 19,
+        "HVF02": 21,
+        "HVF03": 14,
+        "HVF04": 18,
+        "HVF05": 17,
+        "Hesschart": 1,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 39,
+        "K": 55,
+        "Keratograph": 2,
+        "Kinetic": 1,
+        "MAIA": 1,
+        "OCT (Cirrus)": 114,
+        "Pentacam": 1,
+        "Red glass": 4,
+        "SSo": 2,
+        "Sensory": 8,
+        "U/S(B-Scan)": 2,
+        "VA picture": 4,
+        "VA รถนั่ง": 93,
+        "VA/NCT": 670,
+        "VEP": 2,
+        "VF เล็ก": 7,
+        "mfERG": 1,
+        "ขนาดแว่นเดิม": 3,
+        "คำนวณToric": 8,
+        "ตรวจ ก.พ.": 1,
+        "ลองแว่น": 15
+      },
+      "total": 1348
+    },
+    {
+      "date": "2026-04-09",
+      "services": {
+        "Ant.Seg.": 3,
+        "AutoR": 83,
+        "Autorefraction": 38,
+        "CCT": 4,
+        "CCT (Casia2)": 10,
+        "CCT (NT-53P)": 2,
+        "Color": 5,
+        "Color vision": 2,
+        "Confoscan": 8,
+        "ERG": 1,
+        "HRT III": 2,
+        "HVF": 1,
+        "HVF01": 12,
+        "HVF02": 14,
+        "HVF03": 13,
+        "HVF04": 12,
+        "HVF05": 14,
+        "High Res.": 1,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 32,
+        "K": 33,
+        "Keratograph": 2,
+        "OCT (Cirrus)": 105,
+        "Pentacam": 1,
+        "Red glass": 1,
+        "S-cone ERG": 1,
+        "Sensory": 1,
+        "U/S(B-Scan)": 2,
+        "VA รถนั่ง": 65,
+        "VA/NCT": 623,
+        "VEP": 1,
+        "VF เล็ก": 4,
+        "mfERG": 1,
+        "ขนาดแว่นเดิม": 5,
+        "คำนวณToric": 5,
+        "ลองแว่น": 12,
+        "อาชีวอนามัย": 8
+      },
+      "total": 1129
+    },
+    {
+      "date": "2026-04-10",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 73,
+        "Autorefraction": 48,
+        "CCT": 4,
+        "CCT (Casia2)": 2,
+        "CCT (NT-53P)": 5,
+        "Checkup4": 1,
+        "Color": 5,
+        "Color vision": 2,
+        "Confoscan": 4,
+        "ERG": 2,
+        "HRT III": 1,
+        "HVF": 4,
+        "HVF01": 10,
+        "HVF02": 9,
+        "HVF03": 8,
+        "HVF04": 10,
+        "HVF05": 7,
+        "High Res.": 1,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 28,
+        "K": 32,
+        "Keratograph": 3,
+        "OCT (Cirrus)": 54,
+        "S-cone ERG": 1,
+        "SSo": 1,
+        "Sensory": 1,
+        "U/S(B-Scan)": 1,
+        "VA picture": 1,
+        "VA รถนั่ง": 57,
+        "VA/NCT": 444,
+        "VEP": 1,
+        "ขนาดแว่นเดิม": 9,
+        "คำนวณToric": 4,
+        "ลองแว่น": 22
+      },
+      "total": 858
+    },
+    {
+      "date": "2026-04-16",
+      "services": {
+        "Ant.Seg.": 4,
+        "AutoR": 58,
+        "Autorefraction": 34,
+        "CCT": 4,
+        "CCT (Casia2)": 6,
+        "CCT (NT-53P)": 7,
+        "Color": 1,
+        "Color vision": 3,
+        "Confoscan": 6,
+        "Doctor": 2,
+        "HRT III": 1,
+        "HVF01": 11,
+        "HVF02": 12,
+        "HVF03": 10,
+        "HVF04": 11,
+        "HVF05": 8,
+        "High Res.": 2,
+        "IOLMaster": 19,
+        "K": 23,
+        "Keratograph": 2,
+        "MAIA": 1,
+        "OCT (Cirrus)": 78,
+        "Pentacam": 1,
+        "Sensory": 3,
+        "U/S(B-Scan)": 2,
+        "VA picture": 1,
+        "VA รถนั่ง": 57,
+        "VA/NCT": 469,
+        "VF เล็ก": 5,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 6,
+        "ลองแว่น": 10
+      },
+      "total": 859
+    },
+    {
+      "date": "2026-04-17",
+      "services": {
+        "Ant.Seg.": 2,
+        "AutoR": 74,
+        "Autorefraction": 57,
+        "CCT": 2,
+        "Color": 8,
+        "Color vision": 3,
+        "Confoscan": 4,
+        "Doctor": 1,
+        "ERG": 1,
+        "HRT III": 1,
+        "HVF": 5,
+        "HVF01": 10,
+        "HVF02": 11,
+        "HVF03": 13,
+        "HVF04": 11,
+        "HVF05": 11,
+        "High Res.": 1,
+        "IOLMaster": 30,
+        "K": 27,
+        "OCT (Cirrus)": 68,
+        "Red glass": 2,
+        "Sensory": 2,
+        "U/S(B-Scan)": 3,
+        "VA picture": 7,
+        "VA รถนั่ง": 69,
+        "VA/NCT": 551,
+        "VEP": 1,
+        "iol": 1,
+        "refraction clinic": 12,
+        "ขนาดแว่นเดิม": 14,
+        "คำนวณToric": 3,
+        "ลองแว่น": 29,
+        "อาชีวอนามัย": 1
+      },
+      "total": 1035
+    },
+    {
+      "date": "2026-04-18",
+      "services": {
+        "AutoR": 57,
+        "Autorefraction": 12,
+        "CCT": 3,
+        "CCT (Casia2)": 6,
+        "CCT (NT-53P)": 1,
+        "Confoscan": 7,
+        "DIMS": 1,
+        "HVF01": 6,
+        "HVF02": 7,
+        "HVF03": 7,
+        "HVF04": 5,
+        "HVF05": 5,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 10,
+        "K": 12,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 38,
+        "Red glass": 1,
+        "Sensory": 1,
+        "VA รถนั่ง": 25,
+        "VA/NCT": 317,
+        "ขนาดแว่นเดิม": 3,
+        "คำนวณToric": 2,
+        "ลองแว่น": 4,
+        "โครงการวิจัยถ่ายภาพ": 1
+      },
+      "total": 533
+    },
+    {
+      "date": "2026-04-19",
+      "services": {
+        "Amp/SP.": 1,
+        "AutoR": 2,
+        "Autorefraction": 4,
+        "CCT": 1,
+        "CCT (Casia2)": 1,
+        "Color vision": 1,
+        "Hesschart": 1,
+        "IOLMaster": 2,
+        "K": 2,
+        "OCT (Cirrus)": 5,
+        "Red glass": 2,
+        "Sensory": 1,
+        "VA/NCT": 69,
+        "iol": 1,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 2,
+        "ลองแว่น": 1
+      },
+      "total": 97
+    },
+    {
+      "date": "2026-04-20",
+      "services": {
+        "Ant.Seg.": 2,
+        "AutoR": 107,
+        "Autorefraction": 47,
+        "CCT": 13,
+        "CCT (Casia2)": 8,
+        "CCT (NT-53P)": 5,
+        "Color": 6,
+        "Color vision": 11,
+        "Confoscan": 7,
+        "HVF": 1,
+        "HVF01": 22,
+        "HVF02": 18,
+        "HVF03": 21,
+        "HVF04": 14,
+        "HVF05": 16,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 34,
+        "K": 45,
+        "OCT (Cirrus)": 127,
+        "Red glass": 3,
+        "Sensory": 3,
+        "U/S(B-Scan)": 3,
+        "VA picture": 2,
+        "VA รถนั่ง": 76,
+        "VA/NCT": 607,
+        "VF เล็ก": 1,
+        "iol": 1,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 3,
+        "ตรวจสุขภาพชั้น 4": 1,
+        "ตรวจสุขภาพนักศีกษา": 1,
+        "ลองแว่น": 19
+      },
+      "total": 1227
+    },
+    {
+      "date": "2026-04-21",
+      "services": {
+        "AutoR": 90,
+        "Autorefraction": 51,
+        "CCT": 12,
+        "CCT (Casia2)": 20,
+        "CCT (NT-53P)": 1,
+        "Checkup4": 1,
+        "Color": 2,
+        "Color vision": 1,
+        "Confoscan": 11,
+        "ERG": 3,
+        "HRT III": 4,
+        "HVF01": 16,
+        "HVF02": 16,
+        "HVF03": 16,
+        "HVF04": 15,
+        "HVF05": 12,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 45,
+        "K": 53,
+        "Keratograph": 8,
+        "OCT (Cirrus)": 56,
+        "Pentacam": 8,
+        "Red glass": 3,
+        "S-cone ERG": 2,
+        "U/S(B-Scan)": 1,
+        "VA picture": 7,
+        "VA รถนั่ง": 75,
+        "VA/NCT": 653,
+        "VF เล็ก": 3,
+        "mfERG": 1,
+        "ขนาดแว่นเดิม": 3,
+        "คำนวณToric": 6,
+        "ลองแว่น": 10
+      },
+      "total": 1206
+    },
+    {
+      "date": "2026-04-22",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 109,
+        "Autorefraction": 61,
+        "CCT": 4,
+        "CCT (Casia2)": 15,
+        "CCT (NT-53P)": 1,
+        "Checkup4": 2,
+        "Color": 17,
+        "Color vision": 17,
+        "Confoscan": 12,
+        "Doctor": 1,
+        "HVF": 5,
+        "HVF01": 18,
+        "HVF02": 13,
+        "HVF03": 16,
+        "HVF04": 13,
+        "HVF05": 13,
+        "Hesschart": 2,
+        "High Res.": 1,
+        "IOLMaster": 57,
+        "K": 71,
+        "Keratograph": 1,
+        "Kinetic": 1,
+        "OCT (Cirrus)": 96,
+        "Pentacam": 1,
+        "Red glass": 6,
+        "Sensory": 9,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 1,
+        "VA picture": 8,
+        "VA รถนั่ง": 94,
+        "VA/NCT": 748,
+        "VEP": 1,
+        "VF เล็ก": 10,
+        "iol": 2,
+        "mfERG": 1,
+        "ขนาดแว่นเดิม": 4,
+        "คำนวณToric": 17,
+        "ตรวจสุขภาพนักศีกษา": 1,
+        "ลองแว่น": 12,
+        "ลองแว่น prism": 1
+      },
+      "total": 1464
+    },
+    {
+      "date": "2026-04-23",
+      "services": {
+        "Amp/SP.": 1,
+        "Ant.Seg.": 3,
+        "AutoR": 100,
+        "Autorefraction": 53,
+        "CCT": 6,
+        "CCT (Casia2)": 14,
+        "CCT (NT-53P)": 2,
+        "Color": 10,
+        "Color vision": 1,
+        "Confoscan": 5,
+        "Doctor": 10,
+        "HRT III": 1,
+        "HVF01": 19,
+        "HVF02": 21,
+        "HVF03": 19,
+        "HVF04": 15,
+        "HVF05": 18,
+        "High Res.": 3,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 44,
+        "K": 31,
+        "Keratograph": 2,
+        "Lancaster": 1,
+        "Muscle clinic": 1,
+        "OCT (Cirrus)": 100,
+        "OCT01": 1,
+        "Pentacam": 1,
+        "Red glass": 4,
+        "Sensory": 12,
+        "Stereo ที่ไกล": 1,
+        "U/S(B-Scan)": 2,
+        "VA picture": 2,
+        "VA รถนั่ง": 75,
+        "VA/NCT": 666,
+        "VF เล็ก": 1,
+        "iol": 3,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "ขนาดแว่นเดิม": 5,
+        "คำนวณToric": 3,
+        "ลองแว่น": 10,
+        "อาชีวอนามัย": 2
+      },
+      "total": 1271
+    },
+    {
+      "date": "2026-04-24",
+      "services": {
+        "Ant.Seg.": 3,
+        "AutoR": 81,
+        "Autorefraction": 38,
+        "CCT": 7,
+        "CCT (Casia2)": 1,
+        "CCT (NT-53P)": 3,
+        "Checkup4": 1,
+        "Color": 4,
+        "Confoscan": 4,
+        "ERG": 3,
+        "HRT III": 2,
+        "HVF": 3,
+        "HVF01": 11,
+        "HVF02": 14,
+        "HVF03": 12,
+        "HVF04": 11,
+        "HVF05": 8,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 27,
+        "K": 35,
+        "OCT (Cirrus)": 70,
+        "Pentacam": 1,
+        "S-cone ERG": 1,
+        "Sensory": 2,
+        "VA picture": 9,
+        "VA รถนั่ง": 73,
+        "VA/NCT": 581,
+        "VEP": 2,
+        "VF เล็ก": 1,
+        "mfERG": 1,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "ขนาดแว่นเดิม": 5,
+        "คำนวณToric": 7,
+        "ตรวจสุขภาพชั้น 4": 1,
+        "ลองแว่น": 7,
+        "อาชีวอนามัย": 2,
+        "โครงการแว่นตาฟรี": 2
+      },
+      "total": 1036
+    },
+    {
+      "date": "2026-04-25",
+      "services": {
+        "AutoR": 62,
+        "Autorefraction": 24,
+        "CCT": 5,
+        "CCT (NT-53P)": 5,
+        "Color vision": 2,
+        "Confoscan": 2,
+        "HVF01": 13,
+        "HVF02": 10,
+        "HVF03": 10,
+        "HVF04": 10,
+        "HVF05": 7,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 16,
+        "K": 26,
+        "OCT (Cirrus)": 50,
+        "Red glass": 2,
+        "Sensory": 1,
+        "VA รถนั่ง": 35,
+        "VA/NCT": 339,
+        "VF เล็ก": 2,
+        "ขนาดแว่นเดิม": 3,
+        "คำนวณToric": 2,
+        "ลองแว่น": 4
+      },
+      "total": 631
+    },
+    {
+      "date": "2026-04-27",
+      "services": {
+        "Amp/SP.": 1,
+        "Ant.Seg.": 1,
+        "AutoR": 110,
+        "Autorefraction": 74,
+        "CCT": 13,
+        "CCT (Casia2)": 5,
+        "CCT (NT-53P)": 4,
+        "Color": 4,
+        "Color vision": 8,
+        "Color vision 15 Hue": 1,
+        "Confoscan": 7,
+        "ERG": 1,
+        "HVF01": 20,
+        "HVF02": 22,
+        "HVF03": 20,
+        "HVF04": 18,
+        "HVF05": 13,
+        "IOLMaster": 39,
+        "K": 47,
+        "OCT (Cirrus)": 85,
+        "Pentacam": 3,
+        "Red glass": 5,
+        "Sensory": 8,
+        "Stereo ที่ไกล": 1,
+        "VA Picture": 1,
+        "VA picture": 10,
+        "VA รถนั่ง": 84,
+        "VA/NCT": 686,
+        "VEP": 1,
+        "mfERG": 1,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "ขนาดแว่นเดิม": 15,
+        "คำนวณToric": 4,
+        "ตรวจสุขภาพชั้น 4": 2,
+        "ตรวจสุขภาพนักศีกษา": 1,
+        "ลองแว่น": 23,
+        "อาชีวอนามัย": 4
+      },
+      "total": 1343
+    },
+    {
+      "date": "2026-04-28",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 99,
+        "Autorefraction": 39,
+        "CCT": 5,
+        "CCT (Casia2)": 12,
+        "CCT (NT-53P)": 5,
+        "Color": 6,
+        "Color vision": 2,
+        "Confoscan": 6,
+        "ERG": 2,
+        "HRT III": 1,
+        "HVF": 1,
+        "HVF01": 14,
+        "HVF02": 18,
+        "HVF03": 19,
+        "HVF04": 13,
+        "HVF05": 12,
+        "High Res.": 1,
+        "IOLMaster": 41,
+        "K": 43,
+        "Keratograph": 6,
+        "OCT (Cirrus)": 114,
+        "Pentacam": 3,
+        "Red glass": 1,
+        "Sensory": 2,
+        "U/S(B-Scan)": 2,
+        "VA picture": 2,
+        "VA รถนั่ง": 82,
+        "VA/NCT": 656,
+        "VEP": 2,
+        "VF เล็ก": 1,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "คำนวณToric": 9,
+        "ลองแว่น": 11
+      },
+      "total": 1232
+    },
+    {
+      "date": "2026-04-29",
+      "services": {
+        "AutoR": 99,
+        "Autorefraction": 53,
+        "CCT": 9,
+        "CCT (Casia2)": 12,
+        "CCT (NT-53P)": 3,
+        "Color": 10,
+        "Color vision": 5,
+        "Confoscan": 8,
+        "Contrast": 1,
+        "ERG": 1,
+        "Flare cell": 1,
+        "HRT III": 2,
+        "HVF": 1,
+        "HVF01": 23,
+        "HVF02": 22,
+        "HVF03": 20,
+        "HVF04": 21,
+        "HVF05": 18,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 45,
+        "K": 60,
+        "Kinetic": 5,
+        "MAIA": 2,
+        "OCT (Cirrus)": 95,
+        "OCT01": 1,
+        "Pentacam": 4,
+        "Red glass": 4,
+        "Sensory": 4,
+        "Sweep VEP": 1,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 2,
+        "VA picture": 8,
+        "VA รถนั่ง": 93,
+        "VA/NCT": 709,
+        "VEP": 2,
+        "VF เล็ก": 8,
+        "mfERG": 2,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 12,
+        "ลองแว่น": 6
+      },
+      "total": 1375
+    },
+    {
+      "date": "2026-04-30",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 84,
+        "Autorefraction": 52,
+        "CCT": 7,
+        "CCT (Casia2)": 14,
+        "CCT (NT-53P)": 3,
+        "Checkup4": 1,
+        "Color": 9,
+        "Confoscan": 5,
+        "HVF": 15,
+        "HVF01": 17,
+        "HVF02": 15,
+        "HVF03": 15,
+        "HVF04": 12,
+        "HVF05": 9,
+        "High Res.": 1,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 41,
+        "K": 47,
+        "Keratograph": 4,
+        "Muscle clinic": 4,
+        "OCT (Cirrus)": 67,
+        "Pentacam": 2,
+        "Red glass": 5,
+        "SSo": 1,
+        "Sensory": 11,
+        "VA Picture": 15,
+        "VA picture": 1,
+        "VA รถนั่ง": 95,
+        "VA/NCT": 579,
+        "VF เล็ก": 1,
+        "iol": 1,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 1,
+        "ลองแว่น": 5,
+        "โครงการแว่นตาฟรี": 5
+      },
+      "total": 1148
+    },
+    {
+      "date": "2026-05-01",
+      "services": {
+        "Ant.Seg.": 2,
+        "AutoR": 66,
+        "Autorefraction": 33,
+        "CCT": 5,
+        "CCT (Casia2)": 3,
+        "Checkup4": 3,
+        "Color": 8,
+        "Color vision": 5,
+        "Confoscan": 3,
+        "Contact lens clinic": 7,
+        "Doctor": 1,
+        "ERG": 3,
+        "HRT III": 1,
+        "HVF": 1,
+        "HVF01": 8,
+        "HVF02": 11,
+        "HVF03": 9,
+        "HVF04": 8,
+        "HVF05": 8,
+        "IOL (A-Scan)": 4,
+        "IOLMaster": 28,
+        "K": 34,
+        "OCT (Cirrus)": 67,
+        "Pentacam": 1,
+        "Red glass": 3,
+        "SSo": 3,
+        "Sensory": 1,
+        "Stereo ที่ไกล": 1,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 6,
+        "VA picture": 2,
+        "VA รถนั่ง": 61,
+        "VA/NCT": 487,
+        "VEP": 1,
+        "VF เล็ก": 1,
+        "ขนาดแว่นเดิม": 7,
+        "คำนวณToric": 2,
+        "ลองแว่น": 10,
+        "อาชีวอนามัย": 1,
+        "โครงการแว่นตาฟรี": 1
+      },
+      "total": 907
+    },
+    {
+      "date": "2026-05-02",
+      "services": {
+        "AutoR": 39,
+        "Autorefraction": 42,
+        "CCT": 7,
+        "CCT (Casia2)": 5,
+        "CCT (NT-53P)": 1,
+        "Color": 1,
+        "Color vision": 1,
+        "Confoscan": 4,
+        "HVF": 2,
+        "HVF01": 8,
+        "HVF02": 8,
+        "HVF03": 7,
+        "HVF04": 5,
+        "HVF05": 7,
+        "IOLMaster": 31,
+        "K": 30,
+        "OCT (Cirrus)": 48,
+        "Sensory": 2,
+        "VA รถนั่ง": 43,
+        "VA/NCT": 364,
+        "iol": 3,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "คำนวณToric": 18,
+        "ลองแว่น": 8
+      },
+      "total": 685
+    },
+    {
+      "date": "2026-05-03",
+      "services": {
+        "AutoR": 3,
+        "Autorefraction": 7,
+        "IOLMaster": 3,
+        "K": 3,
+        "OCT (Cirrus)": 11,
+        "VA/NCT": 72,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 2,
+        "ลองแว่น": 4
+      },
+      "total": 107
+    },
+    {
+      "date": "2026-05-05",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 88,
+        "Autorefraction": 40,
+        "CCT": 9,
+        "CCT (Casia2)": 15,
+        "CCT (NT-53P)": 2,
+        "Checkup4": 2,
+        "Color": 9,
+        "Color vision": 1,
+        "Confoscan": 11,
+        "Doctor": 11,
+        "ERG": 2,
+        "HRT III": 3,
+        "HVF01": 12,
+        "HVF02": 16,
+        "HVF03": 13,
+        "HVF04": 13,
+        "HVF05": 9,
+        "High Res.": 4,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 31,
+        "K": 50,
+        "Keratograph": 3,
+        "OCT (Cirrus)": 76,
+        "OCT01": 2,
+        "Pentacam": 4,
+        "Red glass": 2,
+        "U/S(B-Scan)": 3,
+        "VA Picture": 6,
+        "VA picture": 2,
+        "VA รถนั่ง": 88,
+        "VA/NCT": 615,
+        "VEP": 2,
+        "ขนาดแว่นเดิม": 5,
+        "คำนวณToric": 5,
+        "ลองแว่น": 8
+      },
+      "total": 1165
+    },
+    {
+      "date": "2026-05-06",
+      "services": {
+        "Amp/SP.": 2,
+        "AutoR": 120,
+        "Autorefraction": 56,
+        "CCT": 5,
+        "CCT (Casia2)": 16,
+        "Checkup4": 1,
+        "Color": 13,
+        "Color vision": 5,
+        "Color vision 15 Hue": 1,
+        "Confoscan": 8,
+        "Contrast": 1,
+        "EOG": 1,
+        "ERG": 1,
+        "HVF01": 22,
+        "HVF02": 22,
+        "HVF03": 18,
+        "HVF04": 21,
+        "HVF05": 8,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 51,
+        "K": 76,
+        "Keratograph": 2,
+        "Lipiview": 1,
+        "OCT (Cirrus)": 119,
+        "Pentacam": 2,
+        "Red glass": 12,
+        "Sensory": 5,
+        "U/S(B-Scan)": 2,
+        "VA picture": 17,
+        "VA รถนั่ง": 105,
+        "VA/NCT": 784,
+        "VEP": 1,
+        "VF เล็ก": 7,
+        "mfERG": 1,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 18,
+        "ลองแว่น": 4
+      },
+      "total": 1532
+    },
+    {
+      "date": "2026-05-07",
+      "services": {
+        "Ant.Seg.": 3,
+        "AutoR": 108,
+        "Autorefraction": 67,
+        "CCT": 2,
+        "CCT (Casia2)": 8,
+        "CCT (NT-53P)": 2,
+        "Color": 6,
+        "Color vision": 5,
+        "Confoscan": 6,
+        "HRT III": 2,
+        "HVF": 12,
+        "HVF01": 14,
+        "HVF02": 12,
+        "HVF03": 14,
+        "HVF04": 15,
+        "HVF05": 10,
+        "IOL (A-Scan)": 3,
+        "IOLMaster": 51,
+        "K": 55,
+        "OCT (Cirrus)": 108,
+        "Pentacam": 1,
+        "Red glass": 2,
+        "U/S(B-Scan)": 2,
+        "VA Picture": 9,
+        "VA picture": 2,
+        "VA รถนั่ง": 101,
+        "VA/NCT": 723,
+        "VF เล็ก": 1,
+        "iol": 2,
+        "ขนาดแว่นเดิม": 3,
+        "คำนวณToric": 9,
+        "ลองแว่น": 17
+      },
+      "total": 1375
+    },
+    {
+      "date": "2026-05-08",
+      "services": {
+        "AutoR": 62,
+        "Autorefraction": 36,
+        "CCT": 12,
+        "CCT (Casia2)": 3,
+        "CCT (NT-53P)": 4,
+        "Color": 1,
+        "Color vision": 3,
+        "Color vision 15 Hue": 1,
+        "Confoscan": 7,
+        "ERG": 1,
+        "HRT III": 2,
+        "HVF": 3,
+        "HVF01": 13,
+        "HVF02": 12,
+        "HVF03": 10,
+        "HVF04": 9,
+        "High Res.": 3,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 26,
+        "K": 30,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 73,
+        "Sensory": 3,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 9,
+        "VA picture": 6,
+        "VA รถนั่ง": 69,
+        "VA/NCT": 543,
+        "VEP": 2,
+        "VF เล็ก": 2,
+        "iol": 2,
+        "mfERG": 1,
+        "ขนาดแว่นเดิม": 6,
+        "คำนวณToric": 5,
+        "ตรวจสุขภาพนักศีกษา": 1,
+        "ลองแว่น": 12,
+        "อาชีวอนามัย": 4,
+        "โครงการแว่นตาฟรี": 1
+      },
+      "total": 980
+    },
+    {
+      "date": "2026-05-09",
+      "services": {
+        "AutoR": 43,
+        "Autorefraction": 15,
+        "CCT": 4,
+        "CCT (Casia2)": 5,
+        "CCT (NT-53P)": 2,
+        "Color vision": 1,
+        "Confoscan": 5,
+        "HVF01": 8,
+        "HVF02": 9,
+        "HVF03": 6,
+        "HVF04": 6,
+        "IOLMaster": 11,
+        "K": 27,
+        "Keratograph": 3,
+        "OCT (Cirrus)": 47,
+        "Sensory": 2,
+        "VA รถนั่ง": 35,
+        "VA/NCT": 294,
+        "VF เล็ก": 1,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 7,
+        "ลองแว่น": 3
+      },
+      "total": 535
+    },
+    {
+      "date": "2026-05-11",
+      "services": {
+        "Amp/SP.": 1,
+        "Ant.Seg.": 1,
+        "AutoR": 118,
+        "Autorefraction": 72,
+        "CCT": 10,
+        "CCT (Casia2)": 5,
+        "CCT (NT-53P)": 8,
+        "Checkup4": 1,
+        "Color": 8,
+        "Color vision": 8,
+        "Confoscan": 8,
+        "HRT III": 1,
+        "HVF01": 22,
+        "HVF02": 26,
+        "HVF03": 24,
+        "HVF04": 23,
+        "HVF05": 3,
+        "IOLMaster": 40,
+        "K": 56,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 133,
+        "Pentacam": 3,
+        "Red glass": 8,
+        "Sensory": 4,
+        "U/S(B-Scan)": 2,
+        "VA picture": 4,
+        "VA รถนั่ง": 87,
+        "VA/NCT": 642,
+        "VF เล็ก": 2,
+        "iol": 1,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 9,
+        "ลองแว่น": 22,
+        "อาชีวอนามัย": 1
+      },
+      "total": 1355
+    },
+    {
+      "date": "2026-05-12",
+      "services": {
+        "Ant.Seg.": 2,
+        "AutoR": 106,
+        "Autorefraction": 50,
+        "CCT": 10,
+        "CCT (Casia2)": 13,
+        "CCT (NT-53P)": 4,
+        "Color": 7,
+        "Color vision": 7,
+        "Confoscan": 9,
+        "Contrast": 1,
+        "ERG": 2,
+        "HRT III": 1,
+        "HVF": 12,
+        "HVF01": 23,
+        "HVF02": 22,
+        "HVF03": 26,
+        "HVF04": 24,
+        "HVF05": 3,
+        "High Res.": 2,
+        "IOLMaster": 32,
+        "K": 54,
+        "Keratograph": 6,
+        "Kinetic": 1,
+        "MAIA": 1,
+        "OCT (Cirrus)": 89,
+        "OCT01": 14,
+        "Pentacam": 7,
+        "Red glass": 1,
+        "Sensory": 4,
+        "Sweep VEP": 1,
+        "VA picture": 6,
+        "VA รถนั่ง": 70,
+        "VA/NCT": 644,
+        "VF เล็ก": 2,
+        "iol": 6,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 4,
+        "ลองแว่น": 8,
+        "อาชีวอนามัย": 1
+      },
+      "total": 1276
+    },
+    {
+      "date": "2026-05-14",
+      "services": {
+        "Amp/SP.": 1,
+        "Ant.Seg.": 1,
+        "AutoR": 90,
+        "Autorefraction": 33,
+        "CCT": 10,
+        "CCT (Casia2)": 4,
+        "CCT (NT-53P)": 2,
+        "Checkup4": 5,
+        "Color": 6,
+        "Color vision": 3,
+        "Color vision 15 Hue": 1,
+        "Confoscan": 4,
+        "HRT III": 1,
+        "HVF": 20,
+        "HVF01": 13,
+        "HVF02": 16,
+        "HVF03": 17,
+        "HVF04": 16,
+        "High Res.": 1,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 35,
+        "K": 33,
+        "OCT (Cirrus)": 78,
+        "Red glass": 4,
+        "Sensory": 2,
+        "U/S(B-Scan)": 4,
+        "VA Picture": 1,
+        "VA รถนั่ง": 64,
+        "VA/NCT": 588,
+        "VF เล็ก": 2,
+        "iol": 3,
+        "คำนวณToric": 8,
+        "ตรวจสุขภาพชั้น 4": 2,
+        "ลองแว่น": 5,
+        "อาชีวอนามัย": 1,
+        "โครงการแว่น stainless": 1
+      },
+      "total": 1077
+    },
+    {
+      "date": "2026-05-15",
+      "services": {
+        "AutoR": 78,
+        "Autorefraction": 36,
+        "CCT": 6,
+        "CCT (Casia2)": 5,
+        "CCT (NT-53P)": 4,
+        "Checkup4": 1,
+        "Color": 5,
+        "Color vision": 3,
+        "Confoscan": 3,
+        "ERG": 3,
+        "HVF01": 13,
+        "HVF02": 13,
+        "HVF03": 11,
+        "HVF04": 15,
+        "HVF05": 13,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 31,
+        "K": 36,
+        "Kinetic": 1,
+        "OCT (Cirrus)": 91,
+        "Pentacam": 1,
+        "Red glass": 5,
+        "Sensory": 2,
+        "U/S(B-Scan)": 3,
+        "VA picture": 4,
+        "VA รถนั่ง": 59,
+        "VA/NCT": 559,
+        "VEP": 2,
+        "VF เล็ก": 1,
+        "iol": 2,
+        "ขนาดแว่นเดิม": 3,
+        "คำนวณToric": 5,
+        "ตรวจสุขภาพนักศีกษาPN": 1,
+        "ลองแว่น": 5,
+        "อาชีวอนามัย": 3
+      },
+      "total": 1024
+    },
+    {
+      "date": "2026-05-16",
+      "services": {
+        "Amp/SP.": 1,
+        "AutoR": 58,
+        "Autorefraction": 18,
+        "CCT": 7,
+        "CCT (Casia2)": 3,
+        "CCT (NT-53P)": 4,
+        "Confoscan": 2,
+        "HVF01": 7,
+        "HVF02": 5,
+        "HVF03": 9,
+        "HVF04": 7,
+        "HVF05": 5,
+        "IOLMaster": 11,
+        "K": 34,
+        "OCT (Cirrus)": 50,
+        "Red glass": 1,
+        "Sensory": 1,
+        "VA Picture": 1,
+        "VA รถนั่ง": 26,
+        "VA/NCT": 380,
+        "VF เล็ก": 1,
+        "iol": 4,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 9,
+        "ลองแว่น": 2,
+        "โครงการวิจัยถ่ายภาพ": 1,
+        "โครงการแว่น stainless": 1
+      },
+      "total": 650
+    },
+    {
+      "date": "2026-05-17",
+      "services": {
+        "AutoR": 6,
+        "Autorefraction": 3,
+        "CCT (NT-53P)": 1,
+        "IOLMaster": 2,
+        "K": 4,
+        "OCT (Cirrus)": 9,
+        "Sensory": 2,
+        "VA/NCT": 65,
+        "ขนาดแว่นเดิม": 2,
+        "ลองแว่น": 2
+      },
+      "total": 96
+    },
+    {
+      "date": "2026-05-18",
+      "services": {
+        "Ant.Seg.": 2,
+        "AutoR": 97,
+        "Autorefraction": 44,
+        "CCT": 4,
+        "CCT (Casia2)": 7,
+        "CCT (NT-53P)": 1,
+        "Checkup4": 1,
+        "Color": 6,
+        "Color vision": 5,
+        "Confoscan": 3,
+        "ERG": 1,
+        "HVF": 1,
+        "HVF01": 17,
+        "HVF02": 17,
+        "HVF03": 17,
+        "HVF04": 13,
+        "HVF05": 10,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 32,
+        "K": 39,
+        "Kinetic": 1,
+        "OCT (Cirrus)": 108,
+        "Red glass": 2,
+        "SSo": 1,
+        "Sensory": 2,
+        "U/S(B-Scan)": 1,
+        "VA picture": 1,
+        "VA รถนั่ง": 84,
+        "VA/NCT": 575,
+        "VF เล็ก": 4,
+        "iol": 1,
+        "ขนาดแว่นเดิม": 4,
+        "คำนวณToric": 3,
+        "ตรวจสุขภาพประกันสังคม": 1,
+        "ลองแว่น": 16,
+        "อาชีวอนามัย": 2,
+        "โครงการแว่น stainless": 4,
+        "โครงการแว่นตาฟรี": 2
+      },
+      "total": 1131
+    },
+    {
+      "date": "2026-05-19",
+      "services": {
+        "AutoR": 62,
+        "Autorefraction": 43,
+        "CCT": 4,
+        "CCT (Casia2)": 16,
+        "CCT (NT-53P)": 2,
+        "Checkup4": 1,
+        "Color": 2,
+        "Color vision": 2,
+        "Confoscan": 10,
+        "ERG": 2,
+        "HRT III": 2,
+        "HVF": 7,
+        "HVF01": 14,
+        "HVF02": 10,
+        "HVF03": 11,
+        "HVF04": 7,
+        "HVF05": 6,
+        "High Res.": 4,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 36,
+        "K": 46,
+        "Keratograph": 1,
+        "Lipiview": 1,
+        "OCT (Cirrus)": 82,
+        "Pentacam": 7,
+        "Red glass": 1,
+        "Sensory": 1,
+        "U/S(B-Scan)": 2,
+        "VA Picture": 1,
+        "VA picture": 3,
+        "VA รถนั่ง": 78,
+        "VA/NCT": 540,
+        "คำนวณToric": 4,
+        "ลองแว่น": 8,
+        "อาชีวอนามัย": 1
+      },
+      "total": 1018
+    },
+    {
+      "date": "2026-05-20",
+      "services": {
+        "AutoR": 117,
+        "Autorefraction": 37,
+        "CCT": 2,
+        "CCT (Casia2)": 15,
+        "CCT (NT-53P)": 3,
+        "Checkup4": 4,
+        "Color": 9,
+        "Color vision": 4,
+        "Confoscan": 14,
+        "ERG": 2,
+        "HRT III": 1,
+        "HVF": 10,
+        "HVF01": 14,
+        "HVF02": 18,
+        "HVF03": 17,
+        "HVF04": 12,
+        "HVF05": 15,
+        "High Res.": 2,
+        "IOL (A-Scan)": 3,
+        "IOLMaster": 42,
+        "K": 48,
+        "Keratograph": 4,
+        "Kinetic": 2,
+        "Lipiview": 1,
+        "OCT (Cirrus)": 93,
+        "Pentacam": 3,
+        "Red glass": 6,
+        "SSo": 1,
+        "Sensory": 7,
+        "U/S(B-Scan)": 1,
+        "VA picture": 14,
+        "VA รถนั่ง": 102,
+        "VA/NCT": 726,
+        "VEP": 3,
+        "VF เล็ก": 4,
+        "ขนาดแว่นเดิม": 8,
+        "คำนวณToric": 8,
+        "ลองแว่น": 12,
+        "อาชีวอนามัย": 1
+      },
+      "total": 1385
+    },
+    {
+      "date": "2026-05-21",
+      "services": {
+        "AutoR": 87,
+        "Autorefraction": 42,
+        "CCT": 9,
+        "CCT (Casia2)": 15,
+        "CCT (NT-53P)": 5,
+        "Checkup4": 1,
+        "Color": 16,
+        "Color vision": 2,
+        "Confoscan": 6,
+        "ERG": 1,
+        "HVF01": 20,
+        "HVF02": 17,
+        "HVF03": 16,
+        "HVF04": 9,
+        "HVF05": 15,
+        "High Res.": 2,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 37,
+        "K": 33,
+        "Keratograph": 3,
+        "OCT (Cirrus)": 88,
+        "Pentacam": 1,
+        "Red glass": 3,
+        "SSo": 1,
+        "Sensory": 2,
+        "U/S(B-Scan)": 2,
+        "VA picture": 1,
+        "VA รถนั่ง": 78,
+        "VA/NCT": 579,
+        "VEP": 1,
+        "VF เล็ก": 2,
+        "iol": 1,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "คำนวณToric": 8,
+        "ลองแว่น": 6,
+        "อาชีวอนามัย": 6
+      },
+      "total": 1117
+    },
+    {
+      "date": "2026-05-22",
+      "services": {
+        "Ant.Seg.": 4,
+        "AutoR": 56,
+        "Autorefraction": 42,
+        "CCT": 6,
+        "CCT (Casia2)": 6,
+        "Color": 1,
+        "Color vision": 2,
+        "Confoscan": 12,
+        "Contact lens clinic": 7,
+        "ERG": 1,
+        "HVF01": 11,
+        "HVF02": 16,
+        "HVF03": 9,
+        "HVF04": 7,
+        "HVF05": 6,
+        "High Res.": 3,
+        "IOL (A-Scan)": 3,
+        "IOLMaster": 20,
+        "K": 30,
+        "OCT (Cirrus)": 61,
+        "Pentacam": 1,
+        "Red glass": 1,
+        "SSo": 1,
+        "U/S(B-Scan)": 3,
+        "VA picture": 2,
+        "VA รถนั่ง": 67,
+        "VA/NCT": 482,
+        "VEP": 1,
+        "VF เล็ก": 1,
+        "iol": 2,
+        "ขนาดแว่นเดิม": 6,
+        "คำนวณToric": 3,
+        "ตรวจสุขภาพชั้น 4": 1,
+        "ตรวจสุขภาพประกันสังคม": 4,
+        "ลองแว่น": 18,
+        "อาชีวอนามัย": 5,
+        "โครงการแว่นตาฟรี": 1
+      },
+      "total": 902
+    },
+    {
+      "date": "2026-05-23",
+      "services": {
+        "Anterior Segment Photo": 3,
+        "AutoR": 44,
+        "Autorefraction": 19,
+        "CCT": 7,
+        "CCT (Casia2)": 1,
+        "CCT (NT-53P)": 1,
+        "Color vision": 1,
+        "FAF 200degrees": 2,
+        "FFA 200degrees": 2,
+        "FFA+ICG HRA": 1,
+        "Fundus / FAF 200degrees": 2,
+        "HVF01": 6,
+        "HVF02": 7,
+        "HVF03": 6,
+        "HVF04": 2,
+        "HVF05": 5,
+        "IOLMaster": 8,
+        "K": 18,
+        "OCT (Cirrus)": 47,
+        "Red glass": 1,
+        "Sensory": 1,
+        "VA picture": 1,
+        "VA รถนั่ง": 41,
+        "VA/NCT": 295,
+        "VF เล็ก": 1,
+        "iol": 1,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 2,
+        "ลองแว่น": 1,
+        "โครงการวิจัยถ่ายภาพ": 2
+      },
+      "total": 529
+    },
+    {
+      "date": "2026-05-25",
+      "services": {
+        "Anterior Segment Photo": 1,
+        "AutoR": 93,
+        "Autorefraction": 52,
+        "CCT": 16,
+        "CCT (Casia2)": 3,
+        "CCT (NT-53P)": 6,
+        "Checkup4": 3,
+        "Color": 10,
+        "Color vision": 6,
+        "Confoscan": 5,
+        "Contrast": 1,
+        "ERG": 2,
+        "Flare cell": 1,
+        "Fundus / FAF 200degrees": 1,
+        "HVF01": 18,
+        "HVF02": 17,
+        "HVF03": 14,
+        "HVF04": 14,
+        "HVF05": 12,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 28,
+        "K": 43,
+        "Kinetic": 1,
+        "MAIA": 1,
+        "OCT (Cirrus)": 93,
+        "OCT Macula/Disc": 1,
+        "OCTA": 1,
+        "Pentacam": 1,
+        "Red glass": 6,
+        "SSo": 1,
+        "Sensory": 3,
+        "Sweep VEP": 1,
+        "U/S(B-Scan)": 1,
+        "VA picture": 7,
+        "VA รถนั่ง": 62,
+        "VA/NCT": 582,
+        "VEP": 2,
+        "VF เล็ก": 2,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 5,
+        "ตรวจ ก.พ.": 1,
+        "ตรวจสุขภาพชั้น 4": 3,
+        "ตรวจสุขภาพประกันสังคม": 1,
+        "ลองแว่น": 15
+      },
+      "total": 1139
+    },
+    {
+      "date": "2026-05-26",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 73,
+        "Autorefraction": 32,
+        "CCT": 13,
+        "CCT (Casia2)": 19,
+        "CCT (NT-53P)": 3,
+        "Checkup4": 3,
+        "Color": 5,
+        "Color vision": 3,
+        "Color vision 15 Hue": 1,
+        "Confoscan": 5,
+        "ERG": 2,
+        "HRT III": 4,
+        "HVF": 2,
+        "HVF01": 12,
+        "HVF02": 15,
+        "HVF03": 10,
+        "HVF04": 12,
+        "HVF05": 10,
+        "High Res.": 2,
+        "IOLMaster": 15,
+        "K": 26,
+        "Keratograph": 5,
+        "OCT (Cirrus)": 63,
+        "OCT01": 2,
+        "Pentacam": 8,
+        "Red glass": 3,
+        "SSo": 1,
+        "Sensory": 4,
+        "U/S(B-Scan)": 1,
+        "VA picture": 8,
+        "VA รถนั่ง": 68,
+        "VA/NCT": 569,
+        "VEP": 1,
+        "VF เล็ก": 2,
+        "ขนาดแว่นเดิม": 8,
+        "คำนวณToric": 8,
+        "ตรวจสุขภาพชั้น 4": 3,
+        "ลองแว่น": 13
+      },
+      "total": 1035
+    },
+    {
+      "date": "2026-05-27",
+      "services": {
+        "Amp/SP.": 1,
+        "AutoR": 106,
+        "Autorefraction": 51,
+        "CCT": 9,
+        "CCT (Casia2)": 9,
+        "CCT (NT-53P)": 1,
+        "Checkup4": 5,
+        "Color": 19,
+        "Color vision": 9,
+        "Confoscan": 7,
+        "ERG": 3,
+        "HVF01": 16,
+        "HVF02": 18,
+        "HVF03": 14,
+        "HVF04": 15,
+        "HVF05": 12,
+        "Hesschart": 1,
+        "High Res.": 2,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 41,
+        "K": 63,
+        "Keratograph": 5,
+        "Kinetic": 2,
+        "MAIA": 2,
+        "OCT (Cirrus)": 109,
+        "OCT01": 3,
+        "Pentacam": 3,
+        "Red glass": 6,
+        "SSo": 3,
+        "Sensory": 10,
+        "Stereo ที่ไกล": 1,
+        "Sweep VEP": 1,
+        "U/S(B-Scan)": 4,
+        "VA Picture": 16,
+        "VA picture": 14,
+        "VA รถนั่ง": 87,
+        "VA/NCT": 734,
+        "VAรถนั่ง": 5,
+        "VEP": 3,
+        "VF เล็ก": 13,
+        "mfERG": 1,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 18,
+        "ลองแว่น": 18,
+        "อาชีวอนามัย": 3,
+        "โครงการแว่น stainless": 1,
+        "โครงการแว่นตาฟรี": 2
+      },
+      "total": 1469
+    },
+    {
+      "date": "2026-05-28",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 68,
+        "Autorefraction": 46,
+        "CCT": 3,
+        "CCT (Casia2)": 13,
+        "CCT (NT-53P)": 2,
+        "Checkup4": 10,
+        "Color": 17,
+        "Color vision": 3,
+        "Confoscan": 11,
+        "HVF01": 16,
+        "HVF02": 15,
+        "HVF03": 13,
+        "HVF04": 9,
+        "HVF05": 9,
+        "High Res.": 1,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 38,
+        "K": 29,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 57,
+        "OCT01": 1,
+        "Pentacam": 1,
+        "Red glass": 3,
+        "Sensory": 1,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 12,
+        "VA picture": 2,
+        "VA รถนั่ง": 63,
+        "VA/NCT": 490,
+        "VF เล็ก": 2,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "refraction clinic": 14,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 3,
+        "ลองแว่น": 21,
+        "โครงการแว่นตาฟรี": 4
+      },
+      "total": 984
+    },
+    {
+      "date": "2026-05-29",
+      "services": {
+        "Ant.Seg.": 4,
+        "AutoR": 73,
+        "Autorefraction": 59,
+        "CCT": 7,
+        "CCT (Casia2)": 2,
+        "CCT (NT-53P)": 1,
+        "Checkup4": 4,
+        "Color": 9,
+        "Color vision": 1,
+        "Confoscan": 4,
+        "ERG": 1,
+        "HRT III": 3,
+        "HVF01": 13,
+        "HVF02": 11,
+        "HVF03": 8,
+        "HVF04": 9,
+        "HVF05": 11,
+        "High Res.": 1,
+        "IOLMaster": 39,
+        "K": 35,
+        "OCT (Cirrus)": 67,
+        "OCT01": 4,
+        "PREPARE 2": 1,
+        "Pentacam": 1,
+        "Red glass": 4,
+        "Sensory": 1,
+        "Stereo ที่ไกล": 1,
+        "U/S(B-Scan)": 2,
+        "VA Picture": 8,
+        "VA picture": 2,
+        "VA รถนั่ง": 81,
+        "VA/NCT": 440,
+        "VF เล็ก": 1,
+        "mfERG": 1,
+        "refraction clinic": 13,
+        "ขนาดแว่นเดิม": 9,
+        "คำนวณToric": 3,
+        "ลองแว่น": 30,
+        "อาชีวอนามัย": 1
+      },
+      "total": 965
+    },
+    {
+      "date": "2026-05-30",
+      "services": {
+        "AutoR": 31,
+        "Autorefraction": 14,
+        "CCT": 5,
+        "CCT (Casia2)": 6,
+        "CCT (NT-53P)": 3,
+        "Confoscan": 4,
+        "HVF01": 5,
+        "HVF02": 7,
+        "HVF03": 5,
+        "HVF04": 4,
+        "HVF05": 2,
+        "IOLMaster": 12,
+        "K": 10,
+        "OCT (Cirrus)": 43,
+        "OCT01": 6,
+        "VA รถนั่ง": 30,
+        "VA/NCT": 316,
+        "VF เล็ก": 2,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 3
+      },
+      "total": 509
+    },
+    {
+      "date": "2026-06-02",
+      "services": {
+        "Ant.Seg.": 2,
+        "Anterior Segment Photo": 8,
+        "AutoR": 55,
+        "Autorefraction": 30,
+        "CCT": 3,
+        "CCT (Casia2)": 6,
+        "CCT (NT-53P)": 1,
+        "Checkup4": 4,
+        "Color": 2,
+        "Color vision": 2,
+        "Confoscan": 4,
+        "Dilate": 21,
+        "ERG": 1,
+        "FFA HRA": 1,
+        "Fundus / FAF 200degrees": 48,
+        "Fundus 45degrees": 4,
+        "HRT III": 2,
+        "HVF": 1,
+        "HVF01": 14,
+        "HVF02": 12,
+        "HVF03": 10,
+        "HVF04": 7,
+        "HVF05": 6,
+        "High Res.": 1,
+        "IOLMaster": 27,
+        "IR+Red free+FAF HRA": 1,
+        "K": 27,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 49,
+        "OCT Macula/Disc": 130,
+        "OCTA": 2,
+        "Pentacam": 1,
+        "Red glass": 1,
+        "Sensory": 3,
+        "VA รถนั่ง": 98,
+        "VA/NCT": 375,
+        "VF เล็ก": 2,
+        "คำนวณToric": 7,
+        "ตรวจสุขภาพชั้น 4": 1,
+        "ลองแว่น": 8
+      },
+      "total": 978
+    },
+    {
+      "date": "2026-06-04",
+      "services": {
+        "AutoR": 24,
+        "Autorefraction": 14,
+        "CCT": 2,
+        "CCT (Casia2)": 4,
+        "CCT (NT-53P)": 2,
+        "Checkup4": 10,
+        "Color": 10,
+        "Confoscan": 3,
+        "DIMS": 1,
+        "FAF 200degrees": 1,
+        "Fundus / FAF 200degrees": 23,
+        "Fundus 45degrees": 1,
+        "HVF01": 4,
+        "HVF02": 7,
+        "HVF03": 5,
+        "HVF04": 2,
+        "HVF05": 3,
+        "High Res.": 1,
+        "IOLMaster": 11,
+        "K": 3,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 21,
+        "OCT Macula/Disc": 44,
+        "Pentacam": 1,
+        "Sensory": 1,
+        "VA picture": 1,
+        "VA รถนั่ง": 39,
+        "VA/NCT": 276,
+        "VF เล็ก": 1,
+        "refraction clinic": 5,
+        "คำนวณToric": 1,
+        "ลองแว่น": 7,
+        "อาชีวอนามัย": 2,
+        "โครงการแว่น stainless": 2
+      },
+      "total": 533
+    },
+    {
+      "date": "2026-06-05",
+      "services": {
+        "AutoR": 15,
+        "Autorefraction": 12,
+        "CCT (NT-53P)": 1,
+        "Checkup4": 1,
+        "Color": 2,
+        "Color vision": 1,
+        "Contact lens clinic": 1,
+        "FAF 200degrees": 1,
+        "Fundus / FAF 200degrees": 17,
+        "Fundus 45degrees": 2,
+        "HVF01": 6,
+        "HVF02": 6,
+        "HVF03": 4,
+        "HVF04": 1,
+        "HVF05": 1,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 10,
+        "K": 12,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 24,
+        "OCT Macula/Disc": 34,
+        "OCT01": 3,
+        "Red glass": 1,
+        "SSo": 1,
+        "Sensory": 2,
+        "Stereo ที่ไกล": 1,
+        "VA picture": 1,
+        "VA รถนั่ง": 24,
+        "VA/NCT": 125,
+        "ตรวจสุขภาพนักศีกษา": 73,
+        "ตรวจสุขภาพประกันสังคม": 3,
+        "อาชีวอนามัย": 6,
+        "โครงการแว่นตาฟรี": 1
+      },
+      "total": 395
+    },
+    {
+      "date": "2026-06-06",
+      "services": {
+        "AutoR": 47,
+        "Autorefraction": 44,
+        "CCT": 5,
+        "CCT (Casia2)": 8,
+        "CCT (NT-53P)": 7,
+        "Color": 2,
+        "Color vision": 2,
+        "Confoscan": 5,
+        "Fundus / FAF 200degrees": 31,
+        "Fundus 45degrees": 2,
+        "HVF": 1,
+        "HVF01": 6,
+        "HVF02": 6,
+        "HVF03": 5,
+        "HVF04": 5,
+        "HVF05": 4,
+        "High Res.": 1,
+        "IOLMaster": 23,
+        "K": 23,
+        "Keratograph": 2,
+        "OCT (Cirrus)": 52,
+        "OCT Macula/Disc": 61,
+        "OCTA": 1,
+        "Pentacam": 1,
+        "Red glass": 3,
+        "Sensory": 4,
+        "U/S(B-Scan)": 1,
+        "VA รถนั่ง": 37,
+        "VA/NCT": 290,
+        "ขนาดแว่นเดิม": 14,
+        "คำนวณToric": 10,
+        "ลองแว่น": 21,
+        "โครงการแว่น stainless": 1
+      },
+      "total": 725
+    },
+    {
+      "date": "2026-06-07",
+      "services": {
+        "AutoR": 15,
+        "Autorefraction": 9,
+        "CCT (NT-53P)": 1,
+        "Confoscan": 2,
+        "IOLMaster": 3,
+        "K": 3,
+        "OCT (Cirrus)": 15,
+        "VA รถนั่ง": 5,
+        "VA/NCT": 77,
+        "ขนาดแว่นเดิม": 2,
+        "ลองแว่น": 7
+      },
+      "total": 139
+    },
+    {
+      "date": "2026-06-08",
+      "services": {
+        "Ant.Seg.": 1,
+        "Anterior Segment Photo": 2,
+        "AutoR": 115,
+        "Autorefraction": 33,
+        "CCT": 3,
+        "CCT (Casia2)": 3,
+        "Checkup4": 6,
+        "Color": 11,
+        "Color vision": 5,
+        "Confoscan": 3,
+        "FAF 200degrees": 4,
+        "FFA 200degrees": 2,
+        "FFA+ICG": 1,
+        "Fundus / FAF 200degrees": 54,
+        "Fundus 45degrees": 22,
+        "HRT III": 1,
+        "HVF01": 20,
+        "HVF02": 20,
+        "HVF03": 17,
+        "HVF04": 16,
+        "HVF05": 17,
+        "High Res.": 1,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 31,
+        "K": 41,
+        "OCT (Cirrus)": 99,
+        "OCT Macula/Disc": 181,
+        "OCTA": 1,
+        "Red glass": 4,
+        "Sensory": 2,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 7,
+        "VA picture": 3,
+        "VA รถนั่ง": 81,
+        "VA/NCT": 600,
+        "VEP": 1,
+        "VF เล็ก": 3,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 2,
+        "ลองแว่น": 7,
+        "อาชีวอนามัย": 4,
+        "โครงการแว่นตาฟรี": 1
+      },
+      "total": 1430
+    },
+    {
+      "date": "2026-06-09",
+      "services": {
+        "Ant.Seg.": 2,
+        "AutoR": 31,
+        "Autorefraction": 54,
+        "CCT": 5,
+        "CCT (Casia2)": 16,
+        "CCT (NT-53P)": 3,
+        "Color": 1,
+        "Color vision": 5,
+        "Confoscan": 10,
+        "HRT III": 3,
+        "HVF01": 15,
+        "HVF02": 14,
+        "HVF03": 12,
+        "HVF04": 9,
+        "HVF05": 7,
+        "IOL (A-Scan)": 3,
+        "IOLMaster": 34,
+        "K": 33,
+        "Keratograph": 4,
+        "OCT (Cirrus)": 58,
+        "Pentacam": 1,
+        "U/S(B-Scan)": 6,
+        "VA picture": 12,
+        "VA รถนั่ง": 74,
+        "VA/NCT": 476,
+        "VF เล็ก": 3,
+        "ขนาดแว่นเดิม": 3,
+        "คำนวณToric": 5,
+        "ตรวจสุขภาพชั้น 4": 3,
+        "ตรวจสุขภาพนักศีกษา": 1,
+        "ตรวจสุขภาพประกันสังคม": 1,
+        "ลองแว่น": 12,
+        "อาชีวอนามัย": 1
+      },
+      "total": 917
+    },
+    {
+      "date": "2026-06-10",
+      "services": {
+        "Amp/SP.": 1,
+        "Ant.Seg.": 2,
+        "Anterior Segment Photo": 8,
+        "AutoR": 125,
+        "Autorefraction": 72,
+        "CCT": 3,
+        "CCT (Casia2)": 22,
+        "CCT (NT-53P)": 4,
+        "Checkup4": 1,
+        "Color": 12,
+        "Color vision": 9,
+        "Confoscan": 17,
+        "ERG": 1,
+        "FAF 200degrees": 16,
+        "FFA HRA": 1,
+        "Fundus / FAF 200degrees": 48,
+        "Fundus 45degrees": 8,
+        "HRT III": 3,
+        "HVF": 5,
+        "HVF01": 17,
+        "HVF02": 18,
+        "HVF03": 20,
+        "HVF04": 15,
+        "HVF05": 15,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 59,
+        "IR+Red free+FAF HRA": 1,
+        "K": 82,
+        "Keratograph": 3,
+        "Kinetic": 2,
+        "MAIA": 3,
+        "OCT (Cirrus)": 118,
+        "OCT Macula/Disc": 217,
+        "OCTA": 2,
+        "Pentacam": 2,
+        "Red glass": 4,
+        "Sensory": 2,
+        "Sweep VEP": 1,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 5,
+        "VA picture": 10,
+        "VA รถนั่ง": 105,
+        "VA/NCT": 732,
+        "VEP": 2,
+        "VF เล็ก": 7,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 9,
+        "ตรวจสุขภาพนักศีกษา": 3,
+        "ตรวจสุขภาพประกันสังคม": 2,
+        "ถ่ายภาพนิ่ง/VDO": 1,
+        "ลองแว่น": 10,
+        "อาชีวอนามัย": 1
+      },
+      "total": 1831
+    },
+    {
+      "date": "2026-06-11",
+      "services": {
+        "Anterior Segment Photo": 3,
+        "AutoR": 93,
+        "Autorefraction": 43,
+        "CCT": 12,
+        "CCT (Casia2)": 14,
+        "CCT (NT-53P)": 2,
+        "Checkup4": 6,
+        "Color": 8,
+        "Color vision": 4,
+        "Confoscan": 12,
+        "FAF 200degrees": 3,
+        "FFA HRA": 1,
+        "FFA+ICG": 1,
+        "FFA+ICG HRA": 1,
+        "Fundus / FAF 200degrees": 42,
+        "Fundus 45degrees": 7,
+        "HVF": 1,
+        "HVF01": 26,
+        "HVF02": 20,
+        "HVF03": 19,
+        "HVF04": 18,
+        "HVF05": 16,
+        "High Res.": 2,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 48,
+        "IR+Red free+FAF HRA": 5,
+        "K": 52,
+        "Keratograph": 1,
+        "Kinetic": 1,
+        "OCT (Cirrus)": 79,
+        "OCT Macula/Disc": 164,
+        "OCT01": 1,
+        "Pentacam": 1,
+        "Red glass": 1,
+        "U/S(B-Scan)": 5,
+        "VA picture": 1,
+        "VA รถนั่ง": 159,
+        "VA/NCT": 562,
+        "VF เล็ก": 2,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 11,
+        "ลองแว่น": 6,
+        "อาชีวอนามัย": 1
+      },
+      "total": 1457
+    },
+    {
+      "date": "2026-06-12",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 75,
+        "Autorefraction": 35,
+        "CCT": 6,
+        "CCT (Casia2)": 4,
+        "CCT (NT-53P)": 2,
+        "Color": 9,
+        "Color vision": 3,
+        "Confoscan": 5,
+        "Contact lens clinic": 1,
+        "ERG": 1,
+        "FAF 200degrees": 7,
+        "FFA 200degrees": 3,
+        "Fundus / FAF 200degrees": 40,
+        "Fundus 45degrees": 9,
+        "HRT III": 1,
+        "HVF": 2,
+        "HVF01": 13,
+        "HVF02": 16,
+        "HVF03": 16,
+        "HVF04": 13,
+        "HVF05": 13,
+        "High Res.": 4,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 25,
+        "K": 33,
+        "OCT (Cirrus)": 93,
+        "OCT Macula/Disc": 157,
+        "OCT01": 4,
+        "OCTA": 1,
+        "Pentacam": 1,
+        "Red glass": 5,
+        "Sensory": 3,
+        "VA Picture": 1,
+        "VA picture": 9,
+        "VA รถนั่ง": 65,
+        "VA/NCT": 572,
+        "VEP": 1,
+        "คำนวณToric": 8,
+        "ตรวจสุขภาพประกันสังคม": 1,
+        "ลองแว่น": 13,
+        "อาชีวอนามัย": 2
+      },
+      "total": 1274
+    },
+    {
+      "date": "2026-06-13",
+      "services": {
+        "AutoR": 82,
+        "Autorefraction": 23,
+        "CCT": 7,
+        "CCT (Casia2)": 7,
+        "CCT (NT-53P)": 2,
+        "Color": 2,
+        "Color vision": 2,
+        "Confoscan": 3,
+        "Fundus / FAF 200degrees": 29,
+        "Fundus 45degrees": 2,
+        "HVF": 3,
+        "HVF01": 10,
+        "HVF02": 9,
+        "HVF03": 10,
+        "HVF04": 10,
+        "HVF05": 9,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 26,
+        "IR+Red free+FAF HRA": 1,
+        "K": 36,
+        "OCT (Cirrus)": 48,
+        "OCT Macula/Disc": 46,
+        "OCT01": 2,
+        "Pentacam": 1,
+        "Red glass": 1,
+        "Sensory": 1,
+        "VA รถนั่ง": 27,
+        "VA/NCT": 371,
+        "VF เล็ก": 1,
+        "คำนวณToric": 7,
+        "ลองแว่น": 2
+      },
+      "total": 781
+    },
+    {
+      "date": "2026-06-15",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 88,
+        "Autorefraction": 30,
+        "CCT": 8,
+        "CCT (Casia2)": 4,
+        "CCT (NT-53P)": 1,
+        "Color": 5,
+        "Color vision": 6,
+        "Confoscan": 7,
+        "ERG": 1,
+        "FAF 200degrees": 6,
+        "FFA 200degrees": 1,
+        "FFA HRA": 1,
+        "FFA+ICG": 1,
+        "Fundus / FAF 200degrees": 69,
+        "Fundus 45degrees": 9,
+        "HVF": 5,
+        "HVF01": 18,
+        "HVF02": 16,
+        "HVF03": 14,
+        "HVF04": 15,
+        "HVF05": 13,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 22,
+        "IR+Red free+FAF HRA": 1,
+        "K": 38,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 106,
+        "OCT Macula/Disc": 193,
+        "OCT01": 1,
+        "Pentacam": 1,
+        "Red glass": 1,
+        "SSo": 1,
+        "Sensory": 3,
+        "U/S(B-Scan)": 4,
+        "VA picture": 2,
+        "VA รถนั่ง": 83,
+        "VA/NCT": 580,
+        "VF เล็ก": 3,
+        "คำนวณToric": 4,
+        "ตรวจสุขภาพชั้น 4": 1,
+        "ตรวจสุขภาพประกันสังคม": 1,
+        "ลองแว่น": 18,
+        "อาชีวอนามัย": 4
+      },
+      "total": 1388
+    },
+    {
+      "date": "2026-06-16",
+      "services": {
+        "Anterior Segment Photo": 2,
+        "AutoR": 94,
+        "Autorefraction": 39,
+        "CCT": 12,
+        "CCT (Casia2)": 15,
+        "CCT (NT-53P)": 1,
+        "Color": 1,
+        "Color vision": 4,
+        "Confoscan": 16,
+        "Contrast": 1,
+        "ERG": 1,
+        "FAF 200degrees": 2,
+        "FFA 200degrees": 1,
+        "Flare cell": 1,
+        "Fundus / FAF 200degrees": 47,
+        "Fundus 45degrees": 7,
+        "HVF": 4,
+        "HVF01": 14,
+        "HVF02": 17,
+        "HVF03": 18,
+        "HVF04": 16,
+        "HVF05": 12,
+        "High Res.": 2,
+        "IOL (A-Scan)": 3,
+        "IOLMaster": 34,
+        "K": 43,
+        "Keratograph": 4,
+        "Kinetic": 2,
+        "MAIA": 2,
+        "OCT (Cirrus)": 83,
+        "OCT Macula/Disc": 198,
+        "OCTA": 5,
+        "Pentacam": 3,
+        "Red glass": 1,
+        "Sensory": 2,
+        "Sweep VEP": 2,
+        "VA picture": 13,
+        "VA รถนั่ง": 128,
+        "VA/NCT": 615,
+        "VEP": 1,
+        "VF เล็ก": 3,
+        "mfERG": 1,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 3,
+        "ตรวจสุขภาพประกันสังคม": 2,
+        "ลองแว่น": 8
+      },
+      "total": 1485
+    },
+    {
+      "date": "2026-06-17",
+      "services": {
+        "Amp/SP.": 1,
+        "AutoR": 110,
+        "Autorefraction": 60,
+        "CCT": 8,
+        "CCT (Casia2)": 19,
+        "CCT (NT-53P)": 1,
+        "Color": 9,
+        "Color vision": 4,
+        "Confoscan": 13,
+        "ERG": 1,
+        "FAF 200degrees": 12,
+        "Fundus / FAF 200degrees": 55,
+        "Fundus 45degrees": 4,
+        "HRT III": 2,
+        "HVF01": 16,
+        "HVF02": 18,
+        "HVF03": 17,
+        "HVF04": 13,
+        "HVF05": 13,
+        "High Res.": 1,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 49,
+        "IR+Red free+FAF HRA": 1,
+        "K": 72,
+        "Keratograph": 1,
+        "Kinetic": 4,
+        "Lancaster": 1,
+        "Lipiview": 1,
+        "MAIA": 1,
+        "OCT (Cirrus)": 82,
+        "OCT Macula/Disc": 235,
+        "OCT01": 14,
+        "OCTA": 1,
+        "Pentacam": 5,
+        "Red glass": 3,
+        "SSo": 1,
+        "Sensory": 1,
+        "U/S(B-Scan)": 2,
+        "VA Picture": 1,
+        "VA picture": 7,
+        "VA รถนั่ง": 92,
+        "VA/NCT": 719,
+        "VEP": 1,
+        "VF เล็ก": 5,
+        "mfERG": 1,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "ขนาดแว่นเดิม": 1,
+        "คำนวณToric": 12,
+        "ตรวจสุขภาพประกันสังคม": 1,
+        "ถ่ายภาพนิ่ง/VDO": 1,
+        "ลองแว่น": 13,
+        "อาชีวอนามัย": 3
+      },
+      "total": 1711
+    },
+    {
+      "date": "2026-06-18",
+      "services": {
+        "Anterior Segment Photo": 3,
+        "AutoR": 78,
+        "Autorefraction": 41,
+        "CCT": 7,
+        "CCT (Casia2)": 12,
+        "CCT (NT-53P)": 3,
+        "Color": 6,
+        "Color vision": 4,
+        "Confoscan": 11,
+        "FAF 200degrees": 8,
+        "FFA+ICG HRA": 2,
+        "Fundus / FAF 200degrees": 44,
+        "Fundus 45degrees": 9,
+        "HRT III": 1,
+        "HVF": 27,
+        "HVF01": 12,
+        "HVF02": 14,
+        "HVF03": 11,
+        "HVF04": 10,
+        "HVF05": 9,
+        "IOLMaster": 28,
+        "IR+Red free+FAF HRA": 3,
+        "K": 33,
+        "Keratograph": 1,
+        "Kinetic": 1,
+        "OCT (Cirrus)": 107,
+        "OCT Macula/Disc": 230,
+        "Red glass": 4,
+        "Stereo Disc": 1,
+        "VA picture": 2,
+        "VA รถนั่ง": 124,
+        "VA/NCT": 564,
+        "VF เล็ก": 4,
+        "print ผลไปโรงพยาบาลอื่น": 2,
+        "refraction clinic": 5,
+        "ขนาดแว่นเดิม": 5,
+        "คำนวณToric": 2,
+        "ลองแว่น": 10
+      },
+      "total": 1438
+    },
+    {
+      "date": "2026-06-19",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 80,
+        "Autorefraction": 49,
+        "CCT": 9,
+        "CCT (Casia2)": 1,
+        "Checkup4": 2,
+        "Color": 3,
+        "Confoscan": 2,
+        "ERG": 1,
+        "FAF 200degrees": 9,
+        "Fundus / FAF 200degrees": 40,
+        "Fundus 200 degrees": 2,
+        "Fundus 45degrees": 13,
+        "HRT III": 3,
+        "HVF": 1,
+        "HVF01": 18,
+        "HVF02": 14,
+        "HVF03": 13,
+        "HVF04": 11,
+        "HVF05": 18,
+        "IOLMaster": 36,
+        "IR+Red free+FAF HRA": 2,
+        "K": 43,
+        "Keratograph": 1,
+        "OCT (Cirrus)": 80,
+        "OCT Macula/Disc": 185,
+        "OCT01": 1,
+        "OCTA": 2,
+        "Pentacam": 2,
+        "Red glass": 2,
+        "SSo": 2,
+        "Sensory": 1,
+        "VA picture": 5,
+        "VA รถนั่ง": 80,
+        "VA/NCT": 583,
+        "ขนาดแว่นเดิม": 4,
+        "คำนวณToric": 5,
+        "ถ่ายภาพนิ่ง/VDO": 2,
+        "ลองแว่น": 15
+      },
+      "total": 1341
+    },
+    {
+      "date": "2026-06-20",
+      "services": {
+        "Amp/SP.": 1,
+        "AutoR": 55,
+        "Autorefraction": 20,
+        "CCT": 8,
+        "CCT (Casia2)": 5,
+        "CCT (NT-53P)": 3,
+        "Color": 1,
+        "Confoscan": 4,
+        "Fundus 200 degrees": 25,
+        "HVF01": 10,
+        "HVF02": 10,
+        "HVF03": 7,
+        "HVF04": 7,
+        "HVF05": 5,
+        "IOLMaster": 8,
+        "IR+Red free+FAF HRA": 3,
+        "K": 24,
+        "OCT (Cirrus)": 56,
+        "OCT Macula/Disc": 44,
+        "Pentacam": 1,
+        "Sensory": 1,
+        "VA รถนั่ง": 33,
+        "VA/NCT": 308,
+        "VF เล็ก": 1,
+        "ขนาดแว่นเดิม": 2,
+        "คำนวณToric": 4,
+        "ลองแว่น": 2
+      },
+      "total": 648
+    },
+    {
+      "date": "2026-06-21",
+      "services": {
+        "Autorefraction": 14,
+        "CCT (NT-53P)": 1,
+        "K": 3,
+        "OCT (Cirrus)": 12,
+        "Sensory": 1,
+        "VA รถนั่ง": 2,
+        "VA/NCT": 54,
+        "ขนาดแว่นเดิม": 1,
+        "ลองแว่น": 2
+      },
+      "total": 90
+    },
+    {
+      "date": "2026-06-22",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 88,
+        "Autorefraction": 33,
+        "CCT": 14,
+        "CCT (Casia2)": 6,
+        "CCT (NT-53P)": 2,
+        "Checkup4": 3,
+        "Color": 6,
+        "Color vision": 5,
+        "Confoscan": 7,
+        "ERG": 2,
+        "FAF 200degrees": 4,
+        "FFA 200degrees": 1,
+        "Fundus 200 degrees": 60,
+        "Fundus 45degrees": 15,
+        "HRT III": 1,
+        "HVF01": 14,
+        "HVF02": 18,
+        "HVF03": 13,
+        "HVF04": 15,
+        "HVF05": 11,
+        "IOL (A-Scan)": 2,
+        "IOLMaster": 26,
+        "IR+Red free+FAF HRA": 2,
+        "K": 29,
+        "OCT (Cirrus)": 108,
+        "OCT Macula/Disc": 179,
+        "OCT01": 2,
+        "OCTA": 3,
+        "Red glass": 4,
+        "Sensory": 8,
+        "U/S(B-Scan)": 6,
+        "VA Picture": 9,
+        "VA picture": 4,
+        "VA รถนั่ง": 95,
+        "VA/NCT": 557,
+        "VF เล็ก": 1,
+        "ขนาดแว่นเดิม": 9,
+        "คำนวณToric": 6,
+        "ตรวจสุขภาพชั้น 4": 2,
+        "ลองแว่น": 17,
+        "อาชีวอนามัย": 7,
+        "โครงการแว่น stainless": 1,
+        "โครงการแว่นตาฟรี": 2
+      },
+      "total": 1398
+    },
+    {
+      "date": "2026-06-23",
+      "services": {
+        "Ant.Seg.": 1,
+        "AutoR": 73,
+        "Autorefraction": 29,
+        "CCT": 4,
+        "CCT (Casia2)": 6,
+        "CCT (NT-53P)": 3,
+        "Color": 3,
+        "Color vision": 2,
+        "Confoscan": 3,
+        "ERG": 2,
+        "Fundus 200 degrees": 23,
+        "Fundus 45degrees": 1,
+        "HRT III": 1,
+        "HVF01": 11,
+        "HVF02": 14,
+        "HVF03": 14,
+        "HVF04": 7,
+        "HVF05": 11,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 16,
+        "K": 32,
+        "Keratograph": 1,
+        "Kinetic": 1,
+        "OCT (Cirrus)": 54,
+        "OCT Macula/Disc": 138,
+        "OCT01": 1,
+        "Pentacam": 3,
+        "SSo": 1,
+        "Sensory": 1,
+        "Sweep VEP": 1,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 2,
+        "VA picture": 3,
+        "VA รถนั่ง": 74,
+        "VA/NCT": 457,
+        "VF เล็ก": 2,
+        "print ผลไปโรงพยาบาลอื่น": 1,
+        "ตรวจสุขภาพชั้น 4": 1,
+        "ลองแว่น": 4
+      },
+      "total": 1003
+    },
+    {
+      "date": "2026-06-24",
+      "services": {
+        "Anterior Segment Photo": 2,
+        "AutoR": 96,
+        "Autorefraction": 39,
+        "CCT": 1,
+        "CCT (Casia2)": 9,
+        "Checkup4": 1,
+        "Color": 11,
+        "Color vision": 8,
+        "Confoscan": 6,
+        "Contrast": 1,
+        "ERG": 2,
+        "FAF 200degrees": 8,
+        "FFA HRA": 1,
+        "Flare cell": 1,
+        "Fundus 200 degrees": 39,
+        "Fundus 45degrees": 5,
+        "HVF": 2,
+        "HVF01": 15,
+        "HVF02": 10,
+        "HVF03": 11,
+        "HVF04": 16,
+        "HVF05": 11,
+        "IOLMaster": 32,
+        "IR+Red free+FAF HRA": 4,
+        "K": 53,
+        "Keratograph": 2,
+        "Kinetic": 3,
+        "MAIA": 2,
+        "OCT (Cirrus)": 68,
+        "OCT Macula/Disc": 187,
+        "OCT01": 2,
+        "OCTA": 2,
+        "Pentacam": 1,
+        "Red glass": 1,
+        "SSo": 3,
+        "Sensory": 1,
+        "Sweep VEP": 1,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 10,
+        "VA picture": 11,
+        "VA รถนั่ง": 69,
+        "VA/NCT": 541,
+        "VEP": 2,
+        "VF เล็ก": 9,
+        "ขนาดแว่นเดิม": 4,
+        "คำนวณToric": 11,
+        "ตรวจสุขภาพประกันสังคม": 2,
+        "ลองแว่น": 12,
+        "อาชีวอนามัย": 5,
+        "โครงการแว่น stainless": 1,
+        "โครงการแว่นตาฟรี": 1
+      },
+      "total": 1336
+    },
+    {
+      "date": "2026-06-25",
+      "services": {
+        "Anterior Segment Photo": 2,
+        "AutoR": 74,
+        "Autorefraction": 41,
+        "CCT": 13,
+        "CCT (Casia2)": 10,
+        "CCT (NT-53P)": 1,
+        "Checkup4": 1,
+        "Color": 8,
+        "Color vision": 4,
+        "Confoscan": 7,
+        "Fundus 200 degrees": 12,
+        "Fundus 45degrees": 1,
+        "HVF01": 13,
+        "HVF02": 11,
+        "HVF03": 16,
+        "HVF04": 14,
+        "HVF05": 16,
+        "IOL (A-Scan)": 1,
+        "IOLMaster": 16,
+        "K": 28,
+        "Keratograph": 3,
+        "OCT (Cirrus)": 60,
+        "OCT Macula/Disc": 48,
+        "Pentacam": 1,
+        "Sensory": 1,
+        "U/S(B-Scan)": 1,
+        "VA Picture": 7,
+        "VA รถนั่ง": 56,
+        "VA/NCT": 301,
+        "VF เล็ก": 1,
+        "print ผลไปโรงพยาบาลอื่น": 2,
+        "ขนาดแว่นเดิม": 3,
+        "คำนวณToric": 5,
+        "ตรวจสุขภาพชั้น 4": 1,
+        "ตรวจสุขภาพประกันสังคม": 1,
+        "ลองแว่น": 15,
+        "อาชีวอนามัย": 3
+      },
+      "total": 798
+    }
+  ],
+  "machine_daily": {
+    "2026-04-01": {
+      "IOL": 35,
+      "VA/NCT": 602,
+      "OCT": 104,
+      "HVF": 83
+    },
+    "2026-04-02": {
+      "VA/NCT": 639,
+      "IOL": 31,
+      "OCT": 69,
+      "HVF": 52
+    },
+    "2026-04-03": {
+      "VA/NCT": 494,
+      "OCT": 73,
+      "IOL": 33,
+      "HVF": 58
+    },
+    "2026-04-04": {
+      "IOL": 21,
+      "VA/NCT": 352,
+      "OCT": 68,
+      "HVF": 49
+    },
+    "2026-04-05": {
+      "VA/NCT": 64,
+      "OCT": 5,
+      "IOL": 2
+    },
+    "2026-04-07": {
+      "IOL": 34,
+      "VA/NCT": 599,
+      "OCT": 82,
+      "HVF": 67
+    },
+    "2026-04-08": {
+      "VA/NCT": 670,
+      "OCT": 114,
+      "IOL": 40,
+      "HVF": 93
+    },
+    "2026-04-09": {
+      "OCT": 105,
+      "IOL": 34,
+      "VA/NCT": 623,
+      "HVF": 66
+    },
+    "2026-04-10": {
+      "VA/NCT": 444,
+      "OCT": 54,
+      "HVF": 48,
+      "IOL": 30
+    },
+    "2026-04-16": {
+      "VA/NCT": 469,
+      "OCT": 78,
+      "IOL": 19,
+      "HVF": 52
+    },
+    "2026-04-17": {
+      "VA/NCT": 551,
+      "OCT": 68,
+      "HVF": 61,
+      "IOL": 30
+    },
+    "2026-04-18": {
+      "IOL": 11,
+      "VA/NCT": 317,
+      "OCT": 38,
+      "HVF": 30
+    },
+    "2026-04-19": {
+      "VA/NCT": 69,
+      "IOL": 2,
+      "OCT": 5
+    },
+    "2026-04-20": {
+      "IOL": 35,
+      "VA/NCT": 607,
+      "HVF": 92,
+      "OCT": 127
+    },
+    "2026-04-21": {
+      "VA/NCT": 653,
+      "IOL": 46,
+      "OCT": 56,
+      "HVF": 75
+    },
+    "2026-04-22": {
+      "OCT": 96,
+      "VA/NCT": 748,
+      "IOL": 57,
+      "HVF": 78
+    },
+    "2026-04-23": {
+      "OCT": 100,
+      "VA/NCT": 666,
+      "IOL": 46,
+      "HVF": 92
+    },
+    "2026-04-24": {
+      "VA/NCT": 581,
+      "OCT": 70,
+      "IOL": 29,
+      "HVF": 59
+    },
+    "2026-04-25": {
+      "VA/NCT": 339,
+      "OCT": 50,
+      "IOL": 17,
+      "HVF": 50
+    },
+    "2026-04-27": {
+      "VA/NCT": 686,
+      "OCT": 85,
+      "HVF": 93,
+      "IOL": 39
+    },
+    "2026-04-28": {
+      "OCT": 114,
+      "VA/NCT": 656,
+      "IOL": 41,
+      "HVF": 77
+    },
+    "2026-04-29": {
+      "VA/NCT": 709,
+      "OCT": 95,
+      "HVF": 105,
+      "IOL": 46
+    },
+    "2026-04-30": {
+      "IOL": 43,
+      "VA/NCT": 579,
+      "OCT": 67,
+      "HVF": 83
+    },
+    "2026-05-01": {
+      "VA/NCT": 487,
+      "OCT": 67,
+      "IOL": 32,
+      "HVF": 45
+    },
+    "2026-05-02": {
+      "IOL": 31,
+      "VA/NCT": 364,
+      "OCT": 48,
+      "HVF": 37
+    },
+    "2026-05-03": {
+      "VA/NCT": 72,
+      "IOL": 3,
+      "OCT": 11
+    },
+    "2026-05-05": {
+      "OCT": 76,
+      "VA/NCT": 615,
+      "IOL": 33,
+      "HVF": 63
+    },
+    "2026-05-06": {
+      "VA/NCT": 784,
+      "OCT": 119,
+      "IOL": 52,
+      "HVF": 91
+    },
+    "2026-05-07": {
+      "IOL": 54,
+      "VA/NCT": 723,
+      "OCT": 108,
+      "HVF": 77
+    },
+    "2026-05-08": {
+      "OCT": 73,
+      "VA/NCT": 543,
+      "HVF": 47,
+      "IOL": 27
+    },
+    "2026-05-09": {
+      "VA/NCT": 294,
+      "OCT": 47,
+      "IOL": 11,
+      "HVF": 29
+    },
+    "2026-05-11": {
+      "OCT": 133,
+      "VA/NCT": 642,
+      "IOL": 40,
+      "HVF": 98
+    },
+    "2026-05-12": {
+      "OCT": 89,
+      "HVF": 110,
+      "VA/NCT": 644,
+      "IOL": 32
+    },
+    "2026-05-14": {
+      "IOL": 37,
+      "OCT": 78,
+      "VA/NCT": 588,
+      "HVF": 82
+    },
+    "2026-05-15": {
+      "OCT": 91,
+      "VA/NCT": 559,
+      "HVF": 65,
+      "IOL": 32
+    },
+    "2026-05-16": {
+      "OCT": 50,
+      "VA/NCT": 380,
+      "IOL": 11,
+      "HVF": 33
+    },
+    "2026-05-17": {
+      "VA/NCT": 65,
+      "OCT": 9,
+      "IOL": 2
+    },
+    "2026-05-18": {
+      "OCT": 108,
+      "IOL": 34,
+      "HVF": 75,
+      "VA/NCT": 575
+    },
+    "2026-05-19": {
+      "OCT": 82,
+      "IOL": 37,
+      "VA/NCT": 540,
+      "HVF": 55
+    },
+    "2026-05-20": {
+      "IOL": 45,
+      "VA/NCT": 726,
+      "OCT": 93,
+      "HVF": 86
+    },
+    "2026-05-21": {
+      "OCT": 88,
+      "IOL": 38,
+      "VA/NCT": 579,
+      "HVF": 77
+    },
+    "2026-05-22": {
+      "OCT": 61,
+      "IOL": 23,
+      "VA/NCT": 482,
+      "HVF": 49
+    },
+    "2026-05-23": {
+      "VA/NCT": 295,
+      "OCT": 47,
+      "IOL": 8,
+      "HVF": 26
+    },
+    "2026-05-25": {
+      "OCT": 93,
+      "VA/NCT": 582,
+      "HVF": 75,
+      "IOL": 29
+    },
+    "2026-05-26": {
+      "IOL": 15,
+      "VA/NCT": 569,
+      "OCT": 63,
+      "HVF": 61
+    },
+    "2026-05-27": {
+      "OCT": 109,
+      "IOL": 42,
+      "VA/NCT": 734,
+      "HVF": 75
+    },
+    "2026-05-28": {
+      "OCT": 57,
+      "VA/NCT": 490,
+      "IOL": 39,
+      "HVF": 62
+    },
+    "2026-05-29": {
+      "VA/NCT": 440,
+      "IOL": 39,
+      "OCT": 67,
+      "HVF": 52
+    },
+    "2026-05-30": {
+      "VA/NCT": 316,
+      "IOL": 12,
+      "OCT": 43,
+      "HVF": 23
+    },
+    "2026-06-02": {
+      "OCT": 49,
+      "IOL": 27,
+      "VA/NCT": 375,
+      "HVF": 50
+    },
+    "2026-06-04": {
+      "VA/NCT": 276,
+      "IOL": 11,
+      "OCT": 21,
+      "HVF": 21
+    },
+    "2026-06-05": {
+      "IOL": 12,
+      "VA/NCT": 125,
+      "OCT": 24,
+      "HVF": 18
+    },
+    "2026-06-06": {
+      "IOL": 23,
+      "VA/NCT": 290,
+      "OCT": 52,
+      "HVF": 27
+    },
+    "2026-06-07": {
+      "VA/NCT": 77,
+      "OCT": 15,
+      "IOL": 3
+    },
+    "2026-06-08": {
+      "VA/NCT": 600,
+      "IOL": 33,
+      "OCT": 99,
+      "HVF": 90
+    },
+    "2026-06-09": {
+      "IOL": 37,
+      "OCT": 58,
+      "VA/NCT": 476,
+      "HVF": 57
+    },
+    "2026-06-10": {
+      "VA/NCT": 732,
+      "IOL": 61,
+      "OCT": 118,
+      "HVF": 90
+    },
+    "2026-06-11": {
+      "OCT": 79,
+      "IOL": 49,
+      "VA/NCT": 562,
+      "HVF": 100
+    },
+    "2026-06-12": {
+      "VA/NCT": 572,
+      "HVF": 73,
+      "OCT": 93,
+      "IOL": 26
+    },
+    "2026-06-13": {
+      "IOL": 27,
+      "HVF": 51,
+      "VA/NCT": 371,
+      "OCT": 48
+    },
+    "2026-06-15": {
+      "OCT": 106,
+      "VA/NCT": 580,
+      "IOL": 23,
+      "HVF": 81
+    },
+    "2026-06-16": {
+      "OCT": 83,
+      "VA/NCT": 615,
+      "HVF": 81,
+      "IOL": 37
+    },
+    "2026-06-17": {
+      "IOL": 51,
+      "VA/NCT": 719,
+      "OCT": 82,
+      "HVF": 77
+    },
+    "2026-06-18": {
+      "OCT": 107,
+      "IOL": 28,
+      "VA/NCT": 564,
+      "HVF": 83
+    },
+    "2026-06-19": {
+      "VA/NCT": 583,
+      "OCT": 80,
+      "IOL": 36,
+      "HVF": 75
+    },
+    "2026-06-20": {
+      "OCT": 56,
+      "IOL": 8,
+      "VA/NCT": 308,
+      "HVF": 39
+    },
+    "2026-06-21": {
+      "VA/NCT": 54,
+      "OCT": 12
+    },
+    "2026-06-22": {
+      "OCT": 108,
+      "IOL": 28,
+      "VA/NCT": 557,
+      "HVF": 71
+    },
+    "2026-06-23": {
+      "HVF": 57,
+      "VA/NCT": 457,
+      "OCT": 54,
+      "IOL": 17
+    },
+    "2026-06-24": {
+      "OCT": 68,
+      "VA/NCT": 541,
+      "IOL": 32,
+      "HVF": 65
+    },
+    "2026-06-25": {
+      "OCT": 60,
+      "VA/NCT": 301,
+      "HVF": 70,
+      "IOL": 17
+    }
+  },
+  "pathway_daily": {
+    "VA/NCT > HVF": {
+      "2026-04-01": {
+        "avg_wait": 53.87,
+        "count": 73,
+        "min_wait": 2.38,
+        "max_wait": 212.6
+      },
+      "2026-04-02": {
+        "avg_wait": 20.43,
+        "count": 49,
+        "min_wait": 1.9,
+        "max_wait": 326.33
+      },
+      "2026-04-03": {
+        "avg_wait": 42.84,
+        "count": 50,
+        "min_wait": 5.23,
+        "max_wait": 207.28
+      },
+      "2026-04-04": {
+        "avg_wait": 55.75,
+        "count": 38,
+        "min_wait": 0.4,
+        "max_wait": 304.35
+      },
+      "2026-04-07": {
+        "avg_wait": 30.77,
+        "count": 57,
+        "min_wait": 4.15,
+        "max_wait": 164.37
+      },
+      "2026-04-08": {
+        "avg_wait": 59.05,
+        "count": 75,
+        "min_wait": 3.93,
+        "max_wait": 214.37
+      },
+      "2026-04-09": {
+        "avg_wait": 56.46,
+        "count": 59,
+        "min_wait": 4.02,
+        "max_wait": 254.78
+      },
+      "2026-04-10": {
+        "avg_wait": 34.54,
+        "count": 44,
+        "min_wait": 5.1,
+        "max_wait": 202.75
+      },
+      "2026-04-16": {
+        "avg_wait": 32.45,
+        "count": 44,
+        "min_wait": 1.45,
+        "max_wait": 284.05
+      },
+      "2026-04-17": {
+        "avg_wait": 28.76,
+        "count": 53,
+        "min_wait": 1.62,
+        "max_wait": 97.38
+      },
+      "2026-04-18": {
+        "avg_wait": 9.93,
+        "count": 30,
+        "min_wait": 0.15,
+        "max_wait": 21.87
+      },
+      "2026-04-20": {
+        "avg_wait": 55.77,
+        "count": 76,
+        "min_wait": 3.62,
+        "max_wait": 227.98
+      },
+      "2026-04-21": {
+        "avg_wait": 25.36,
+        "count": 68,
+        "min_wait": 0.52,
+        "max_wait": 119.5
+      },
+      "2026-04-22": {
+        "avg_wait": 52.35,
+        "count": 72,
+        "min_wait": 10.55,
+        "max_wait": 263.83
+      },
+      "2026-04-23": {
+        "avg_wait": 58.92,
+        "count": 81,
+        "min_wait": 4.37,
+        "max_wait": 290.7
+      },
+      "2026-04-24": {
+        "avg_wait": 24.88,
+        "count": 50,
+        "min_wait": 3.23,
+        "max_wait": 103.9
+      },
+      "2026-04-25": {
+        "avg_wait": 64.12,
+        "count": 43,
+        "min_wait": 4.35,
+        "max_wait": 323.18
+      },
+      "2026-04-27": {
+        "avg_wait": 61.15,
+        "count": 80,
+        "min_wait": 3.4,
+        "max_wait": 301.0
+      },
+      "2026-04-28": {
+        "avg_wait": 30.17,
+        "count": 67,
+        "min_wait": 1.17,
+        "max_wait": 140.28
+      },
+      "2026-04-29": {
+        "avg_wait": 98.25,
+        "count": 94,
+        "min_wait": 5.6,
+        "max_wait": 322.2
+      },
+      "2026-04-30": {
+        "avg_wait": 30.56,
+        "count": 69,
+        "min_wait": 2.08,
+        "max_wait": 181.52
+      },
+      "2026-05-01": {
+        "avg_wait": 31.29,
+        "count": 41,
+        "min_wait": 3.78,
+        "max_wait": 324.52
+      },
+      "2026-05-02": {
+        "avg_wait": 19.8,
+        "count": 34,
+        "min_wait": 3.57,
+        "max_wait": 126.62
+      },
+      "2026-05-05": {
+        "avg_wait": 18.48,
+        "count": 60,
+        "min_wait": 0.9,
+        "max_wait": 203.55
+      },
+      "2026-05-06": {
+        "avg_wait": 59.49,
+        "count": 82,
+        "min_wait": 2.0,
+        "max_wait": 186.98
+      },
+      "2026-05-07": {
+        "avg_wait": 49.23,
+        "count": 72,
+        "min_wait": 2.77,
+        "max_wait": 154.58
+      },
+      "2026-05-08": {
+        "avg_wait": 27.8,
+        "count": 44,
+        "min_wait": 4.8,
+        "max_wait": 84.93
+      },
+      "2026-05-09": {
+        "avg_wait": 32.51,
+        "count": 28,
+        "min_wait": 2.95,
+        "max_wait": 56.73
+      },
+      "2026-05-11": {
+        "avg_wait": 76.65,
+        "count": 92,
+        "min_wait": 0.3,
+        "max_wait": 310.97
+      },
+      "2026-05-12": {
+        "avg_wait": 126.58,
+        "count": 85,
+        "min_wait": 5.58,
+        "max_wait": 439.18
+      },
+      "2026-05-14": {
+        "avg_wait": 55.06,
+        "count": 69,
+        "min_wait": 0.23,
+        "max_wait": 175.7
+      },
+      "2026-05-15": {
+        "avg_wait": 20.73,
+        "count": 59,
+        "min_wait": 0.13,
+        "max_wait": 72.65
+      },
+      "2026-05-16": {
+        "avg_wait": 9.9,
+        "count": 32,
+        "min_wait": 1.32,
+        "max_wait": 25.83
+      },
+      "2026-05-18": {
+        "avg_wait": 27.8,
+        "count": 63,
+        "min_wait": 0.33,
+        "max_wait": 137.18
+      },
+      "2026-05-19": {
+        "avg_wait": 22.06,
+        "count": 48,
+        "min_wait": 0.45,
+        "max_wait": 223.97
+      },
+      "2026-05-20": {
+        "avg_wait": 21.36,
+        "count": 76,
+        "min_wait": 0.78,
+        "max_wait": 242.65
+      },
+      "2026-05-21": {
+        "avg_wait": 48.6,
+        "count": 68,
+        "min_wait": 0.2,
+        "max_wait": 144.33
+      },
+      "2026-05-22": {
+        "avg_wait": 27.4,
+        "count": 39,
+        "min_wait": 0.88,
+        "max_wait": 130.67
+      },
+      "2026-05-23": {
+        "avg_wait": 15.15,
+        "count": 24,
+        "min_wait": 2.85,
+        "max_wait": 116.65
+      },
+      "2026-05-25": {
+        "avg_wait": 38.77,
+        "count": 65,
+        "min_wait": 0.68,
+        "max_wait": 233.2
+      },
+      "2026-05-26": {
+        "avg_wait": 35.7,
+        "count": 54,
+        "min_wait": 6.75,
+        "max_wait": 133.0
+      },
+      "2026-05-27": {
+        "avg_wait": 25.22,
+        "count": 58,
+        "min_wait": 0.17,
+        "max_wait": 246.38
+      },
+      "2026-05-28": {
+        "avg_wait": 42.39,
+        "count": 55,
+        "min_wait": 2.28,
+        "max_wait": 238.32
+      },
+      "2026-05-29": {
+        "avg_wait": 28.74,
+        "count": 45,
+        "min_wait": 0.42,
+        "max_wait": 93.57
+      },
+      "2026-05-30": {
+        "avg_wait": 18.32,
+        "count": 22,
+        "min_wait": 2.75,
+        "max_wait": 65.73
+      },
+      "2026-06-02": {
+        "avg_wait": 25.74,
+        "count": 43,
+        "min_wait": 1.45,
+        "max_wait": 213.17
+      },
+      "2026-06-04": {
+        "avg_wait": 14.53,
+        "count": 17,
+        "min_wait": 2.85,
+        "max_wait": 30.35
+      },
+      "2026-06-05": {
+        "avg_wait": 12.15,
+        "count": 14,
+        "min_wait": 3.48,
+        "max_wait": 27.32
+      },
+      "2026-06-06": {
+        "avg_wait": 8.29,
+        "count": 26,
+        "min_wait": 2.7,
+        "max_wait": 27.65
+      },
+      "2026-06-08": {
+        "avg_wait": 49.33,
+        "count": 87,
+        "min_wait": 2.47,
+        "max_wait": 113.93
+      },
+      "2026-06-09": {
+        "avg_wait": 9.94,
+        "count": 56,
+        "min_wait": 0.07,
+        "max_wait": 79.67
+      },
+      "2026-06-10": {
+        "avg_wait": 59.79,
+        "count": 72,
+        "min_wait": 8.95,
+        "max_wait": 161.78
+      },
+      "2026-06-11": {
+        "avg_wait": 84.12,
+        "count": 77,
+        "min_wait": 0.5,
+        "max_wait": 365.62
+      },
+      "2026-06-12": {
+        "avg_wait": 60.2,
+        "count": 67,
+        "min_wait": 0.22,
+        "max_wait": 302.67
+      },
+      "2026-06-13": {
+        "avg_wait": 38.76,
+        "count": 44,
+        "min_wait": 2.85,
+        "max_wait": 326.6
+      },
+      "2026-06-15": {
+        "avg_wait": 46.26,
+        "count": 74,
+        "min_wait": 5.4,
+        "max_wait": 259.05
+      },
+      "2026-06-16": {
+        "avg_wait": 44.68,
+        "count": 62,
+        "min_wait": 0.82,
+        "max_wait": 307.42
+      },
+      "2026-06-17": {
+        "avg_wait": 43.53,
+        "count": 66,
+        "min_wait": 0.25,
+        "max_wait": 228.0
+      },
+      "2026-06-18": {
+        "avg_wait": 44.71,
+        "count": 72,
+        "min_wait": 0.22,
+        "max_wait": 283.1
+      },
+      "2026-06-19": {
+        "avg_wait": 73.66,
+        "count": 66,
+        "min_wait": 0.13,
+        "max_wait": 424.6
+      },
+      "2026-06-20": {
+        "avg_wait": 23.03,
+        "count": 36,
+        "min_wait": 1.4,
+        "max_wait": 186.57
+      },
+      "2026-06-22": {
+        "avg_wait": 20.82,
+        "count": 61,
+        "min_wait": 0.17,
+        "max_wait": 157.9
+      },
+      "2026-06-23": {
+        "avg_wait": 51.49,
+        "count": 50,
+        "min_wait": 4.73,
+        "max_wait": 133.43
+      },
+      "2026-06-24": {
+        "avg_wait": 67.56,
+        "count": 60,
+        "min_wait": 5.0,
+        "max_wait": 250.97
+      },
+      "2026-06-25": {
+        "avg_wait": 86.34,
+        "count": 59,
+        "min_wait": 17.58,
+        "max_wait": 288.13
+      }
+    },
+    "VA/NCT > IOL": {
+      "2026-04-01": {
+        "avg_wait": 92.8,
+        "count": 29,
+        "min_wait": 0.55,
+        "max_wait": 261.28
+      },
+      "2026-04-02": {
+        "avg_wait": 84.23,
+        "count": 24,
+        "min_wait": 0.13,
+        "max_wait": 436.45
+      },
+      "2026-04-03": {
+        "avg_wait": 120.0,
+        "count": 25,
+        "min_wait": 0.62,
+        "max_wait": 344.08
+      },
+      "2026-04-04": {
+        "avg_wait": 123.52,
+        "count": 20,
+        "min_wait": 26.32,
+        "max_wait": 409.23
+      },
+      "2026-04-05": {
+        "avg_wait": 86.2,
+        "count": 1,
+        "min_wait": 86.2,
+        "max_wait": 86.2
+      },
+      "2026-04-07": {
+        "avg_wait": 79.46,
+        "count": 29,
+        "min_wait": 3.3,
+        "max_wait": 426.02
+      },
+      "2026-04-08": {
+        "avg_wait": 102.41,
+        "count": 34,
+        "min_wait": 0.22,
+        "max_wait": 328.2
+      },
+      "2026-04-09": {
+        "avg_wait": 83.18,
+        "count": 30,
+        "min_wait": 0.53,
+        "max_wait": 292.83
+      },
+      "2026-04-10": {
+        "avg_wait": 108.9,
+        "count": 23,
+        "min_wait": 11.0,
+        "max_wait": 303.45
+      },
+      "2026-04-16": {
+        "avg_wait": 48.62,
+        "count": 17,
+        "min_wait": 5.12,
+        "max_wait": 158.37
+      },
+      "2026-04-17": {
+        "avg_wait": 58.19,
+        "count": 27,
+        "min_wait": 3.7,
+        "max_wait": 193.9
+      },
+      "2026-04-18": {
+        "avg_wait": 103.93,
+        "count": 10,
+        "min_wait": 8.03,
+        "max_wait": 327.82
+      },
+      "2026-04-19": {
+        "avg_wait": 56.44,
+        "count": 2,
+        "min_wait": 4.97,
+        "max_wait": 107.9
+      },
+      "2026-04-20": {
+        "avg_wait": 80.69,
+        "count": 30,
+        "min_wait": 2.97,
+        "max_wait": 357.93
+      },
+      "2026-04-21": {
+        "avg_wait": 92.01,
+        "count": 37,
+        "min_wait": 0.3,
+        "max_wait": 258.88
+      },
+      "2026-04-22": {
+        "avg_wait": 100.63,
+        "count": 47,
+        "min_wait": 0.22,
+        "max_wait": 260.53
+      },
+      "2026-04-23": {
+        "avg_wait": 108.31,
+        "count": 38,
+        "min_wait": 3.12,
+        "max_wait": 293.92
+      },
+      "2026-04-24": {
+        "avg_wait": 97.87,
+        "count": 22,
+        "min_wait": 5.55,
+        "max_wait": 255.22
+      },
+      "2026-04-25": {
+        "avg_wait": 54.8,
+        "count": 16,
+        "min_wait": 1.72,
+        "max_wait": 161.15
+      },
+      "2026-04-27": {
+        "avg_wait": 91.87,
+        "count": 33,
+        "min_wait": 9.13,
+        "max_wait": 222.22
+      },
+      "2026-04-28": {
+        "avg_wait": 129.72,
+        "count": 33,
+        "min_wait": 10.5,
+        "max_wait": 277.53
+      },
+      "2026-04-29": {
+        "avg_wait": 121.02,
+        "count": 37,
+        "min_wait": 4.35,
+        "max_wait": 314.22
+      },
+      "2026-04-30": {
+        "avg_wait": 136.25,
+        "count": 35,
+        "min_wait": 39.42,
+        "max_wait": 305.85
+      },
+      "2026-05-01": {
+        "avg_wait": 139.27,
+        "count": 22,
+        "min_wait": 1.5,
+        "max_wait": 521.43
+      },
+      "2026-05-02": {
+        "avg_wait": 75.86,
+        "count": 25,
+        "min_wait": 5.78,
+        "max_wait": 222.88
+      },
+      "2026-05-03": {
+        "avg_wait": 36.72,
+        "count": 3,
+        "min_wait": 0.63,
+        "max_wait": 108.45
+      },
+      "2026-05-05": {
+        "avg_wait": 63.14,
+        "count": 26,
+        "min_wait": 0.32,
+        "max_wait": 260.8
+      },
+      "2026-05-06": {
+        "avg_wait": 82.64,
+        "count": 43,
+        "min_wait": 7.48,
+        "max_wait": 191.8
+      },
+      "2026-05-07": {
+        "avg_wait": 70.92,
+        "count": 37,
+        "min_wait": 0.12,
+        "max_wait": 385.97
+      },
+      "2026-05-08": {
+        "avg_wait": 76.6,
+        "count": 20,
+        "min_wait": 13.32,
+        "max_wait": 192.22
+      },
+      "2026-05-09": {
+        "avg_wait": 59.1,
+        "count": 9,
+        "min_wait": 4.57,
+        "max_wait": 148.3
+      },
+      "2026-05-11": {
+        "avg_wait": 101.22,
+        "count": 31,
+        "min_wait": 0.15,
+        "max_wait": 416.82
+      },
+      "2026-05-12": {
+        "avg_wait": 93.26,
+        "count": 30,
+        "min_wait": 0.13,
+        "max_wait": 284.77
+      },
+      "2026-05-14": {
+        "avg_wait": 52.9,
+        "count": 29,
+        "min_wait": 0.27,
+        "max_wait": 199.1
+      },
+      "2026-05-15": {
+        "avg_wait": 99.82,
+        "count": 25,
+        "min_wait": 0.18,
+        "max_wait": 305.87
+      },
+      "2026-05-16": {
+        "avg_wait": 51.23,
+        "count": 10,
+        "min_wait": 5.77,
+        "max_wait": 181.75
+      },
+      "2026-05-17": {
+        "avg_wait": 11.75,
+        "count": 2,
+        "min_wait": 3.07,
+        "max_wait": 20.42
+      },
+      "2026-05-18": {
+        "avg_wait": 56.77,
+        "count": 32,
+        "min_wait": 0.33,
+        "max_wait": 387.92
+      },
+      "2026-05-19": {
+        "avg_wait": 90.09,
+        "count": 28,
+        "min_wait": 3.22,
+        "max_wait": 288.5
+      },
+      "2026-05-20": {
+        "avg_wait": 109.99,
+        "count": 32,
+        "min_wait": 2.47,
+        "max_wait": 348.95
+      },
+      "2026-05-21": {
+        "avg_wait": 43.74,
+        "count": 32,
+        "min_wait": 0.98,
+        "max_wait": 163.0
+      },
+      "2026-05-22": {
+        "avg_wait": 75.26,
+        "count": 17,
+        "min_wait": 0.65,
+        "max_wait": 321.03
+      },
+      "2026-05-23": {
+        "avg_wait": 20.83,
+        "count": 7,
+        "min_wait": 3.38,
+        "max_wait": 52.05
+      },
+      "2026-05-25": {
+        "avg_wait": 66.54,
+        "count": 26,
+        "min_wait": 7.25,
+        "max_wait": 337.92
+      },
+      "2026-05-26": {
+        "avg_wait": 69.64,
+        "count": 11,
+        "min_wait": 13.27,
+        "max_wait": 184.0
+      },
+      "2026-05-27": {
+        "avg_wait": 85.32,
+        "count": 37,
+        "min_wait": 0.55,
+        "max_wait": 518.45
+      },
+      "2026-05-28": {
+        "avg_wait": 43.73,
+        "count": 28,
+        "min_wait": 0.27,
+        "max_wait": 141.07
+      },
+      "2026-05-29": {
+        "avg_wait": 49.93,
+        "count": 33,
+        "min_wait": 0.12,
+        "max_wait": 313.87
+      },
+      "2026-05-30": {
+        "avg_wait": 81.11,
+        "count": 11,
+        "min_wait": 10.23,
+        "max_wait": 172.73
+      },
+      "2026-06-02": {
+        "avg_wait": 58.87,
+        "count": 24,
+        "min_wait": 0.25,
+        "max_wait": 186.28
+      },
+      "2026-06-04": {
+        "avg_wait": 29.03,
+        "count": 11,
+        "min_wait": 0.22,
+        "max_wait": 103.13
+      },
+      "2026-06-05": {
+        "avg_wait": 56.81,
+        "count": 7,
+        "min_wait": 0.53,
+        "max_wait": 372.57
+      },
+      "2026-06-06": {
+        "avg_wait": 98.76,
+        "count": 21,
+        "min_wait": 0.23,
+        "max_wait": 300.12
+      },
+      "2026-06-07": {
+        "avg_wait": 47.67,
+        "count": 3,
+        "min_wait": 33.27,
+        "max_wait": 59.98
+      },
+      "2026-06-08": {
+        "avg_wait": 57.6,
+        "count": 24,
+        "min_wait": 0.1,
+        "max_wait": 366.0
+      },
+      "2026-06-09": {
+        "avg_wait": 55.19,
+        "count": 17,
+        "min_wait": 4.3,
+        "max_wait": 240.77
+      },
+      "2026-06-10": {
+        "avg_wait": 125.88,
+        "count": 48,
+        "min_wait": 12.67,
+        "max_wait": 412.38
+      },
+      "2026-06-11": {
+        "avg_wait": 127.16,
+        "count": 35,
+        "min_wait": 0.27,
+        "max_wait": 405.82
+      },
+      "2026-06-12": {
+        "avg_wait": 61.19,
+        "count": 24,
+        "min_wait": 0.27,
+        "max_wait": 189.23
+      },
+      "2026-06-13": {
+        "avg_wait": 78.3,
+        "count": 23,
+        "min_wait": 9.03,
+        "max_wait": 306.58
+      },
+      "2026-06-15": {
+        "avg_wait": 84.51,
+        "count": 19,
+        "min_wait": 9.3,
+        "max_wait": 248.17
+      },
+      "2026-06-16": {
+        "avg_wait": 108.52,
+        "count": 25,
+        "min_wait": 9.43,
+        "max_wait": 365.03
+      },
+      "2026-06-17": {
+        "avg_wait": 110.45,
+        "count": 43,
+        "min_wait": 12.63,
+        "max_wait": 231.6
+      },
+      "2026-06-18": {
+        "avg_wait": 66.23,
+        "count": 21,
+        "min_wait": 4.23,
+        "max_wait": 289.47
+      },
+      "2026-06-19": {
+        "avg_wait": 119.16,
+        "count": 34,
+        "min_wait": 3.12,
+        "max_wait": 424.45
+      },
+      "2026-06-20": {
+        "avg_wait": 94.4,
+        "count": 7,
+        "min_wait": 4.12,
+        "max_wait": 227.88
+      },
+      "2026-06-22": {
+        "avg_wait": 72.11,
+        "count": 19,
+        "min_wait": 4.17,
+        "max_wait": 329.5
+      },
+      "2026-06-23": {
+        "avg_wait": 68.79,
+        "count": 15,
+        "min_wait": 3.1,
+        "max_wait": 201.93
+      },
+      "2026-06-24": {
+        "avg_wait": 77.35,
+        "count": 23,
+        "min_wait": 14.3,
+        "max_wait": 384.13
+      },
+      "2026-06-25": {
+        "avg_wait": 47.4,
+        "count": 11,
+        "min_wait": 23.35,
+        "max_wait": 151.87
+      }
+    },
+    "VA/NCT > OCT": {
+      "2026-04-01": {
+        "avg_wait": 81.48,
+        "count": 82,
+        "min_wait": 0.22,
+        "max_wait": 290.78
+      },
+      "2026-04-02": {
+        "avg_wait": 94.36,
+        "count": 62,
+        "min_wait": 3.15,
+        "max_wait": 286.63
+      },
+      "2026-04-03": {
+        "avg_wait": 88.27,
+        "count": 64,
+        "min_wait": 22.08,
+        "max_wait": 282.07
+      },
+      "2026-04-04": {
+        "avg_wait": 113.59,
+        "count": 57,
+        "min_wait": 39.42,
+        "max_wait": 304.03
+      },
+      "2026-04-05": {
+        "avg_wait": 67.92,
+        "count": 5,
+        "min_wait": 1.25,
+        "max_wait": 137.43
+      },
+      "2026-04-07": {
+        "avg_wait": 62.64,
+        "count": 67,
+        "min_wait": 6.57,
+        "max_wait": 258.57
+      },
+      "2026-04-08": {
+        "avg_wait": 95.83,
+        "count": 97,
+        "min_wait": 1.23,
+        "max_wait": 265.7
+      },
+      "2026-04-09": {
+        "avg_wait": 93.89,
+        "count": 94,
+        "min_wait": 5.85,
+        "max_wait": 297.52
+      },
+      "2026-04-10": {
+        "avg_wait": 79.39,
+        "count": 46,
+        "min_wait": 3.88,
+        "max_wait": 272.87
+      },
+      "2026-04-16": {
+        "avg_wait": 63.87,
+        "count": 62,
+        "min_wait": 0.58,
+        "max_wait": 357.75
+      },
+      "2026-04-17": {
+        "avg_wait": 56.92,
+        "count": 59,
+        "min_wait": 2.45,
+        "max_wait": 292.17
+      },
+      "2026-04-18": {
+        "avg_wait": 45.36,
+        "count": 36,
+        "min_wait": 4.48,
+        "max_wait": 140.7
+      },
+      "2026-04-19": {
+        "avg_wait": 24.15,
+        "count": 5,
+        "min_wait": 9.37,
+        "max_wait": 49.23
+      },
+      "2026-04-20": {
+        "avg_wait": 60.33,
+        "count": 104,
+        "min_wait": 0.17,
+        "max_wait": 296.37
+      },
+      "2026-04-21": {
+        "avg_wait": 73.11,
+        "count": 52,
+        "min_wait": 12.27,
+        "max_wait": 257.6
+      },
+      "2026-04-22": {
+        "avg_wait": 99.4,
+        "count": 85,
+        "min_wait": 1.92,
+        "max_wait": 338.92
+      },
+      "2026-04-23": {
+        "avg_wait": 113.27,
+        "count": 88,
+        "min_wait": 3.82,
+        "max_wait": 340.95
+      },
+      "2026-04-24": {
+        "avg_wait": 55.46,
+        "count": 60,
+        "min_wait": 5.35,
+        "max_wait": 271.72
+      },
+      "2026-04-25": {
+        "avg_wait": 69.47,
+        "count": 42,
+        "min_wait": 5.7,
+        "max_wait": 328.3
+      },
+      "2026-04-27": {
+        "avg_wait": 122.22,
+        "count": 73,
+        "min_wait": 3.97,
+        "max_wait": 359.73
+      },
+      "2026-04-28": {
+        "avg_wait": 125.7,
+        "count": 104,
+        "min_wait": 15.67,
+        "max_wait": 271.93
+      },
+      "2026-04-29": {
+        "avg_wait": 115.46,
+        "count": 82,
+        "min_wait": 0.82,
+        "max_wait": 521.48
+      },
+      "2026-04-30": {
+        "avg_wait": 113.23,
+        "count": 56,
+        "min_wait": 16.25,
+        "max_wait": 381.07
+      },
+      "2026-05-01": {
+        "avg_wait": 76.74,
+        "count": 61,
+        "min_wait": 5.48,
+        "max_wait": 258.32
+      },
+      "2026-05-02": {
+        "avg_wait": 104.22,
+        "count": 39,
+        "min_wait": 10.8,
+        "max_wait": 278.73
+      },
+      "2026-05-03": {
+        "avg_wait": 48.2,
+        "count": 11,
+        "min_wait": 1.37,
+        "max_wait": 164.62
+      },
+      "2026-05-05": {
+        "avg_wait": 89.0,
+        "count": 63,
+        "min_wait": 5.57,
+        "max_wait": 308.87
+      },
+      "2026-05-06": {
+        "avg_wait": 148.19,
+        "count": 106,
+        "min_wait": 1.1,
+        "max_wait": 416.08
+      },
+      "2026-05-07": {
+        "avg_wait": 74.11,
+        "count": 93,
+        "min_wait": 3.2,
+        "max_wait": 273.33
+      },
+      "2026-05-08": {
+        "avg_wait": 63.47,
+        "count": 65,
+        "min_wait": 1.85,
+        "max_wait": 231.52
+      },
+      "2026-05-09": {
+        "avg_wait": 72.34,
+        "count": 41,
+        "min_wait": 15.22,
+        "max_wait": 228.72
+      },
+      "2026-05-11": {
+        "avg_wait": 95.71,
+        "count": 115,
+        "min_wait": 8.4,
+        "max_wait": 349.12
+      },
+      "2026-05-12": {
+        "avg_wait": 93.11,
+        "count": 75,
+        "min_wait": 5.65,
+        "max_wait": 295.88
+      },
+      "2026-05-14": {
+        "avg_wait": 61.05,
+        "count": 74,
+        "min_wait": 2.2,
+        "max_wait": 316.55
+      },
+      "2026-05-15": {
+        "avg_wait": 52.05,
+        "count": 80,
+        "min_wait": 1.0,
+        "max_wait": 196.93
+      },
+      "2026-05-16": {
+        "avg_wait": 85.73,
+        "count": 44,
+        "min_wait": 9.88,
+        "max_wait": 277.95
+      },
+      "2026-05-17": {
+        "avg_wait": 35.66,
+        "count": 9,
+        "min_wait": 0.48,
+        "max_wait": 151.23
+      },
+      "2026-05-18": {
+        "avg_wait": 75.92,
+        "count": 87,
+        "min_wait": 8.02,
+        "max_wait": 249.87
+      },
+      "2026-05-19": {
+        "avg_wait": 93.58,
+        "count": 70,
+        "min_wait": 2.33,
+        "max_wait": 308.33
+      },
+      "2026-05-20": {
+        "avg_wait": 93.79,
+        "count": 83,
+        "min_wait": 3.17,
+        "max_wait": 318.33
+      },
+      "2026-05-21": {
+        "avg_wait": 74.1,
+        "count": 76,
+        "min_wait": 1.37,
+        "max_wait": 258.15
+      },
+      "2026-05-22": {
+        "avg_wait": 43.7,
+        "count": 58,
+        "min_wait": 1.7,
+        "max_wait": 329.9
+      },
+      "2026-05-23": {
+        "avg_wait": 60.68,
+        "count": 39,
+        "min_wait": 2.12,
+        "max_wait": 264.98
+      },
+      "2026-05-25": {
+        "avg_wait": 58.76,
+        "count": 85,
+        "min_wait": 1.03,
+        "max_wait": 300.92
+      },
+      "2026-05-26": {
+        "avg_wait": 62.79,
+        "count": 54,
+        "min_wait": 0.07,
+        "max_wait": 270.18
+      },
+      "2026-05-27": {
+        "avg_wait": 105.77,
+        "count": 99,
+        "min_wait": 4.65,
+        "max_wait": 410.68
+      },
+      "2026-05-28": {
+        "avg_wait": 80.45,
+        "count": 49,
+        "min_wait": 1.95,
+        "max_wait": 263.2
+      },
+      "2026-05-29": {
+        "avg_wait": 83.05,
+        "count": 56,
+        "min_wait": 0.18,
+        "max_wait": 336.28
+      },
+      "2026-05-30": {
+        "avg_wait": 71.73,
+        "count": 40,
+        "min_wait": 3.83,
+        "max_wait": 226.08
+      },
+      "2026-06-02": {
+        "avg_wait": 47.41,
+        "count": 39,
+        "min_wait": 4.0,
+        "max_wait": 196.02
+      },
+      "2026-06-04": {
+        "avg_wait": 56.95,
+        "count": 17,
+        "min_wait": 1.15,
+        "max_wait": 270.77
+      },
+      "2026-06-05": {
+        "avg_wait": 25.29,
+        "count": 18,
+        "min_wait": 1.33,
+        "max_wait": 176.6
+      },
+      "2026-06-06": {
+        "avg_wait": 91.28,
+        "count": 45,
+        "min_wait": 24.3,
+        "max_wait": 298.1
+      },
+      "2026-06-07": {
+        "avg_wait": 63.22,
+        "count": 14,
+        "min_wait": 6.8,
+        "max_wait": 181.55
+      },
+      "2026-06-08": {
+        "avg_wait": 75.49,
+        "count": 85,
+        "min_wait": 0.13,
+        "max_wait": 275.2
+      },
+      "2026-06-09": {
+        "avg_wait": 80.4,
+        "count": 46,
+        "min_wait": 0.33,
+        "max_wait": 259.67
+      },
+      "2026-06-10": {
+        "avg_wait": 136.68,
+        "count": 103,
+        "min_wait": 20.9,
+        "max_wait": 466.28
+      },
+      "2026-06-11": {
+        "avg_wait": 87.97,
+        "count": 60,
+        "min_wait": 5.55,
+        "max_wait": 351.88
+      },
+      "2026-06-12": {
+        "avg_wait": 86.33,
+        "count": 85,
+        "min_wait": 0.73,
+        "max_wait": 326.82
+      },
+      "2026-06-13": {
+        "avg_wait": 83.87,
+        "count": 43,
+        "min_wait": 13.18,
+        "max_wait": 299.57
+      },
+      "2026-06-15": {
+        "avg_wait": 74.2,
+        "count": 90,
+        "min_wait": 0.27,
+        "max_wait": 336.17
+      },
+      "2026-06-16": {
+        "avg_wait": 105.19,
+        "count": 69,
+        "min_wait": 27.22,
+        "max_wait": 303.25
+      },
+      "2026-06-17": {
+        "avg_wait": 111.57,
+        "count": 70,
+        "min_wait": 7.93,
+        "max_wait": 376.3
+      },
+      "2026-06-18": {
+        "avg_wait": 91.32,
+        "count": 85,
+        "min_wait": 1.42,
+        "max_wait": 480.83
+      },
+      "2026-06-19": {
+        "avg_wait": 59.73,
+        "count": 70,
+        "min_wait": 3.2,
+        "max_wait": 209.33
+      },
+      "2026-06-20": {
+        "avg_wait": 76.22,
+        "count": 51,
+        "min_wait": 5.37,
+        "max_wait": 274.45
+      },
+      "2026-06-21": {
+        "avg_wait": 3.09,
+        "count": 7,
+        "min_wait": 0.07,
+        "max_wait": 18.38
+      },
+      "2026-06-22": {
+        "avg_wait": 51.02,
+        "count": 94,
+        "min_wait": 9.45,
+        "max_wait": 281.13
+      },
+      "2026-06-23": {
+        "avg_wait": 38.19,
+        "count": 43,
+        "min_wait": 1.58,
+        "max_wait": 171.22
+      },
+      "2026-06-24": {
+        "avg_wait": 102.19,
+        "count": 60,
+        "min_wait": 12.88,
+        "max_wait": 326.13
+      },
+      "2026-06-25": {
+        "avg_wait": 79.78,
+        "count": 53,
+        "min_wait": 4.98,
+        "max_wait": 276.32
+      }
+    },
+    "VA/NCT > HVF/OCT": {
+      "2026-04-01": {
+        "avg_wait": 140.64,
+        "count": 18,
+        "min_wait": 19.6,
+        "max_wait": 240.7
+      },
+      "2026-04-02": {
+        "avg_wait": 127.69,
+        "count": 8,
+        "min_wait": 50.3,
+        "max_wait": 326.33
+      },
+      "2026-04-03": {
+        "avg_wait": 136.38,
+        "count": 16,
+        "min_wait": 61.68,
+        "max_wait": 282.07
+      },
+      "2026-04-04": {
+        "avg_wait": 178.72,
+        "count": 8,
+        "min_wait": 117.57,
+        "max_wait": 304.35
+      },
+      "2026-04-07": {
+        "avg_wait": 100.8,
+        "count": 12,
+        "min_wait": 35.77,
+        "max_wait": 210.95
+      },
+      "2026-04-08": {
+        "avg_wait": 126.04,
+        "count": 35,
+        "min_wait": 33.5,
+        "max_wait": 214.37
+      },
+      "2026-04-09": {
+        "avg_wait": 132.81,
+        "count": 19,
+        "min_wait": 51.7,
+        "max_wait": 282.83
+      },
+      "2026-04-10": {
+        "avg_wait": 121.2,
+        "count": 4,
+        "min_wait": 57.78,
+        "max_wait": 246.47
+      },
+      "2026-04-16": {
+        "avg_wait": 87.16,
+        "count": 7,
+        "min_wait": 52.63,
+        "max_wait": 162.93
+      },
+      "2026-04-17": {
+        "avg_wait": 63.12,
+        "count": 11,
+        "min_wait": 25.07,
+        "max_wait": 97.38
+      },
+      "2026-04-18": {
+        "avg_wait": 85.95,
+        "count": 6,
+        "min_wait": 32.1,
+        "max_wait": 140.7
+      },
+      "2026-04-20": {
+        "avg_wait": 101.51,
+        "count": 24,
+        "min_wait": 24.0,
+        "max_wait": 227.98
+      },
+      "2026-04-21": {
+        "avg_wait": 123.16,
+        "count": 6,
+        "min_wait": 41.95,
+        "max_wait": 257.6
+      },
+      "2026-04-22": {
+        "avg_wait": 143.35,
+        "count": 29,
+        "min_wait": 19.92,
+        "max_wait": 318.17
+      },
+      "2026-04-23": {
+        "avg_wait": 179.06,
+        "count": 19,
+        "min_wait": 85.55,
+        "max_wait": 340.95
+      },
+      "2026-04-24": {
+        "avg_wait": 76.2,
+        "count": 6,
+        "min_wait": 59.22,
+        "max_wait": 113.9
+      },
+      "2026-04-25": {
+        "avg_wait": 134.18,
+        "count": 9,
+        "min_wait": 69.62,
+        "max_wait": 248.15
+      },
+      "2026-04-27": {
+        "avg_wait": 180.1,
+        "count": 17,
+        "min_wait": 57.75,
+        "max_wait": 301.0
+      },
+      "2026-04-28": {
+        "avg_wait": 112.06,
+        "count": 9,
+        "min_wait": 16.55,
+        "max_wait": 237.7
+      },
+      "2026-04-29": {
+        "avg_wait": 188.08,
+        "count": 28,
+        "min_wait": 58.0,
+        "max_wait": 322.2
+      },
+      "2026-04-30": {
+        "avg_wait": 109.71,
+        "count": 18,
+        "min_wait": 54.32,
+        "max_wait": 181.52
+      },
+      "2026-05-01": {
+        "avg_wait": 104.52,
+        "count": 9,
+        "min_wait": 35.98,
+        "max_wait": 324.52
+      },
+      "2026-05-02": {
+        "avg_wait": 154.81,
+        "count": 10,
+        "min_wait": 40.97,
+        "max_wait": 278.73
+      },
+      "2026-05-05": {
+        "avg_wait": 74.71,
+        "count": 10,
+        "min_wait": 43.93,
+        "max_wait": 117.48
+      },
+      "2026-05-06": {
+        "avg_wait": 177.17,
+        "count": 27,
+        "min_wait": 23.1,
+        "max_wait": 359.63
+      },
+      "2026-05-07": {
+        "avg_wait": 116.55,
+        "count": 18,
+        "min_wait": 59.2,
+        "max_wait": 209.3
+      },
+      "2026-05-08": {
+        "avg_wait": 99.65,
+        "count": 8,
+        "min_wait": 36.65,
+        "max_wait": 187.4
+      },
+      "2026-05-09": {
+        "avg_wait": 131.73,
+        "count": 6,
+        "min_wait": 38.9,
+        "max_wait": 228.72
+      },
+      "2026-05-11": {
+        "avg_wait": 152.3,
+        "count": 27,
+        "min_wait": 40.52,
+        "max_wait": 310.97
+      },
+      "2026-05-12": {
+        "avg_wait": 158.29,
+        "count": 15,
+        "min_wait": 53.85,
+        "max_wait": 439.18
+      },
+      "2026-05-14": {
+        "avg_wait": 95.62,
+        "count": 13,
+        "min_wait": 15.22,
+        "max_wait": 143.88
+      },
+      "2026-05-15": {
+        "avg_wait": 83.42,
+        "count": 11,
+        "min_wait": 42.48,
+        "max_wait": 146.58
+      },
+      "2026-05-16": {
+        "avg_wait": 98.49,
+        "count": 10,
+        "min_wait": 25.22,
+        "max_wait": 277.95
+      },
+      "2026-05-18": {
+        "avg_wait": 102.48,
+        "count": 18,
+        "min_wait": 41.18,
+        "max_wait": 154.5
+      },
+      "2026-05-19": {
+        "avg_wait": 97.01,
+        "count": 9,
+        "min_wait": 34.97,
+        "max_wait": 223.97
+      },
+      "2026-05-20": {
+        "avg_wait": 113.58,
+        "count": 26,
+        "min_wait": 15.18,
+        "max_wait": 309.17
+      },
+      "2026-05-21": {
+        "avg_wait": 106.83,
+        "count": 19,
+        "min_wait": 2.63,
+        "max_wait": 172.53
+      },
+      "2026-05-22": {
+        "avg_wait": 73.11,
+        "count": 8,
+        "min_wait": 32.15,
+        "max_wait": 153.45
+      },
+      "2026-05-23": {
+        "avg_wait": 118.58,
+        "count": 4,
+        "min_wait": 27.27,
+        "max_wait": 264.98
+      },
+      "2026-05-25": {
+        "avg_wait": 130.47,
+        "count": 18,
+        "min_wait": 14.95,
+        "max_wait": 300.92
+      },
+      "2026-05-26": {
+        "avg_wait": 80.68,
+        "count": 11,
+        "min_wait": 7.73,
+        "max_wait": 125.0
+      },
+      "2026-05-27": {
+        "avg_wait": 130.82,
+        "count": 18,
+        "min_wait": 10.07,
+        "max_wait": 270.32
+      },
+      "2026-05-28": {
+        "avg_wait": 119.99,
+        "count": 16,
+        "min_wait": 29.72,
+        "max_wait": 241.67
+      },
+      "2026-05-29": {
+        "avg_wait": 99.0,
+        "count": 5,
+        "min_wait": 63.22,
+        "max_wait": 158.43
+      },
+      "2026-05-30": {
+        "avg_wait": 83.64,
+        "count": 6,
+        "min_wait": 4.25,
+        "max_wait": 189.82
+      },
+      "2026-06-02": {
+        "avg_wait": 77.68,
+        "count": 7,
+        "min_wait": 39.12,
+        "max_wait": 109.95
+      },
+      "2026-06-04": {
+        "avg_wait": 51.02,
+        "count": 3,
+        "min_wait": 19.42,
+        "max_wait": 91.12
+      },
+      "2026-06-05": {
+        "avg_wait": 14.1,
+        "count": 6,
+        "min_wait": 8.03,
+        "max_wait": 21.85
+      },
+      "2026-06-06": {
+        "avg_wait": 93.02,
+        "count": 6,
+        "min_wait": 58.23,
+        "max_wait": 172.1
+      },
+      "2026-06-08": {
+        "avg_wait": 113.19,
+        "count": 22,
+        "min_wait": 16.85,
+        "max_wait": 232.57
+      },
+      "2026-06-09": {
+        "avg_wait": 101.49,
+        "count": 8,
+        "min_wait": 17.72,
+        "max_wait": 259.67
+      },
+      "2026-06-10": {
+        "avg_wait": 157.86,
+        "count": 23,
+        "min_wait": 88.45,
+        "max_wait": 331.92
+      },
+      "2026-06-11": {
+        "avg_wait": 145.87,
+        "count": 10,
+        "min_wait": 71.08,
+        "max_wait": 192.1
+      },
+      "2026-06-12": {
+        "avg_wait": 130.1,
+        "count": 18,
+        "min_wait": 0.22,
+        "max_wait": 302.67
+      },
+      "2026-06-13": {
+        "avg_wait": 134.35,
+        "count": 5,
+        "min_wait": 52.0,
+        "max_wait": 277.55
+      },
+      "2026-06-15": {
+        "avg_wait": 105.6,
+        "count": 26,
+        "min_wait": 41.42,
+        "max_wait": 186.48
+      },
+      "2026-06-16": {
+        "avg_wait": 149.12,
+        "count": 8,
+        "min_wait": 64.9,
+        "max_wait": 307.42
+      },
+      "2026-06-17": {
+        "avg_wait": 166.13,
+        "count": 16,
+        "min_wait": 44.73,
+        "max_wait": 376.3
+      },
+      "2026-06-18": {
+        "avg_wait": 111.32,
+        "count": 19,
+        "min_wait": 3.08,
+        "max_wait": 283.1
+      },
+      "2026-06-19": {
+        "avg_wait": 115.03,
+        "count": 12,
+        "min_wait": 4.63,
+        "max_wait": 183.55
+      },
+      "2026-06-20": {
+        "avg_wait": 144.98,
+        "count": 5,
+        "min_wait": 99.83,
+        "max_wait": 186.57
+      },
+      "2026-06-22": {
+        "avg_wait": 66.96,
+        "count": 13,
+        "min_wait": 12.02,
+        "max_wait": 97.87
+      },
+      "2026-06-23": {
+        "avg_wait": 84.38,
+        "count": 6,
+        "min_wait": 5.2,
+        "max_wait": 119.63
+      },
+      "2026-06-24": {
+        "avg_wait": 138.66,
+        "count": 16,
+        "min_wait": 55.15,
+        "max_wait": 279.03
+      },
+      "2026-06-25": {
+        "avg_wait": 152.08,
+        "count": 15,
+        "min_wait": 68.77,
+        "max_wait": 288.13
+      }
+    },
+    "VA/NCT > HVF/IOL": {
+      "2026-04-01": {
+        "avg_wait": 139.62,
+        "count": 1,
+        "min_wait": 139.62,
+        "max_wait": 139.62
+      },
+      "2026-04-03": {
+        "avg_wait": 238.72,
+        "count": 1,
+        "min_wait": 238.72,
+        "max_wait": 238.72
+      },
+      "2026-04-04": {
+        "avg_wait": 249.82,
+        "count": 1,
+        "min_wait": 249.82,
+        "max_wait": 249.82
+      },
+      "2026-04-07": {
+        "avg_wait": 112.17,
+        "count": 1,
+        "min_wait": 112.17,
+        "max_wait": 112.17
+      },
+      "2026-04-08": {
+        "avg_wait": 328.2,
+        "count": 1,
+        "min_wait": 328.2,
+        "max_wait": 328.2
+      },
+      "2026-04-09": {
+        "avg_wait": 138.14,
+        "count": 3,
+        "min_wait": 56.85,
+        "max_wait": 217.63
+      },
+      "2026-04-10": {
+        "avg_wait": 124.93,
+        "count": 2,
+        "min_wait": 109.03,
+        "max_wait": 140.83
+      },
+      "2026-04-16": {
+        "avg_wait": 84.7,
+        "count": 4,
+        "min_wait": 54.12,
+        "max_wait": 117.73
+      },
+      "2026-04-17": {
+        "avg_wait": 113.08,
+        "count": 1,
+        "min_wait": 113.08,
+        "max_wait": 113.08
+      },
+      "2026-04-18": {
+        "avg_wait": 133.66,
+        "count": 2,
+        "min_wait": 75.92,
+        "max_wait": 191.4
+      },
+      "2026-04-20": {
+        "avg_wait": 174.27,
+        "count": 1,
+        "min_wait": 174.27,
+        "max_wait": 174.27
+      },
+      "2026-04-21": {
+        "avg_wait": 146.63,
+        "count": 3,
+        "min_wait": 81.27,
+        "max_wait": 211.38
+      },
+      "2026-04-22": {
+        "avg_wait": 157.5,
+        "count": 1,
+        "min_wait": 157.5,
+        "max_wait": 157.5
+      },
+      "2026-04-23": {
+        "avg_wait": 208.18,
+        "count": 4,
+        "min_wait": 135.65,
+        "max_wait": 238.32
+      },
+      "2026-04-24": {
+        "avg_wait": 195.57,
+        "count": 2,
+        "min_wait": 169.72,
+        "max_wait": 221.43
+      },
+      "2026-04-27": {
+        "avg_wait": 145.8,
+        "count": 5,
+        "min_wait": 81.37,
+        "max_wait": 177.28
+      },
+      "2026-04-28": {
+        "avg_wait": 217.01,
+        "count": 3,
+        "min_wait": 151.58,
+        "max_wait": 277.53
+      },
+      "2026-04-29": {
+        "avg_wait": 202.91,
+        "count": 4,
+        "min_wait": 96.2,
+        "max_wait": 293.72
+      },
+      "2026-04-30": {
+        "avg_wait": 134.59,
+        "count": 5,
+        "min_wait": 72.75,
+        "max_wait": 209.75
+      },
+      "2026-05-01": {
+        "avg_wait": 55.2,
+        "count": 1,
+        "min_wait": 55.2,
+        "max_wait": 55.2
+      },
+      "2026-05-05": {
+        "avg_wait": 203.55,
+        "count": 1,
+        "min_wait": 203.55,
+        "max_wait": 203.55
+      },
+      "2026-05-06": {
+        "avg_wait": 177.42,
+        "count": 2,
+        "min_wait": 176.0,
+        "max_wait": 178.83
+      },
+      "2026-05-07": {
+        "avg_wait": 283.42,
+        "count": 1,
+        "min_wait": 283.42,
+        "max_wait": 283.42
+      },
+      "2026-05-11": {
+        "avg_wait": 182.91,
+        "count": 2,
+        "min_wait": 135.15,
+        "max_wait": 230.67
+      },
+      "2026-05-12": {
+        "avg_wait": 365.57,
+        "count": 1,
+        "min_wait": 365.57,
+        "max_wait": 365.57
+      },
+      "2026-05-14": {
+        "avg_wait": 142.87,
+        "count": 3,
+        "min_wait": 94.9,
+        "max_wait": 199.1
+      },
+      "2026-05-15": {
+        "avg_wait": 192.55,
+        "count": 2,
+        "min_wait": 187.5,
+        "max_wait": 197.6
+      },
+      "2026-05-18": {
+        "avg_wait": 65.56,
+        "count": 2,
+        "min_wait": 40.2,
+        "max_wait": 90.93
+      },
+      "2026-05-19": {
+        "avg_wait": 174.88,
+        "count": 1,
+        "min_wait": 174.88,
+        "max_wait": 174.88
+      },
+      "2026-05-21": {
+        "avg_wait": 59.5,
+        "count": 1,
+        "min_wait": 59.5,
+        "max_wait": 59.5
+      },
+      "2026-05-22": {
+        "avg_wait": 76.18,
+        "count": 1,
+        "min_wait": 76.18,
+        "max_wait": 76.18
+      },
+      "2026-05-25": {
+        "avg_wait": 66.83,
+        "count": 3,
+        "min_wait": 41.73,
+        "max_wait": 83.52
+      },
+      "2026-05-27": {
+        "avg_wait": 76.1,
+        "count": 1,
+        "min_wait": 76.1,
+        "max_wait": 76.1
+      },
+      "2026-05-28": {
+        "avg_wait": 124.73,
+        "count": 1,
+        "min_wait": 124.73,
+        "max_wait": 124.73
+      },
+      "2026-06-02": {
+        "avg_wait": 66.64,
+        "count": 3,
+        "min_wait": 37.5,
+        "max_wait": 123.22
+      },
+      "2026-06-06": {
+        "avg_wait": 109.59,
+        "count": 2,
+        "min_wait": 101.57,
+        "max_wait": 117.62
+      },
+      "2026-06-08": {
+        "avg_wait": 75.47,
+        "count": 2,
+        "min_wait": 66.7,
+        "max_wait": 84.25
+      },
+      "2026-06-09": {
+        "avg_wait": 0.62,
+        "count": 1,
+        "min_wait": 0.62,
+        "max_wait": 0.62
+      },
+      "2026-06-10": {
+        "avg_wait": 412.38,
+        "count": 1,
+        "min_wait": 412.38,
+        "max_wait": 412.38
+      },
+      "2026-06-11": {
+        "avg_wait": 234.09,
+        "count": 4,
+        "min_wait": 99.72,
+        "max_wait": 289.5
+      },
+      "2026-06-12": {
+        "avg_wait": 188.3,
+        "count": 1,
+        "min_wait": 188.3,
+        "max_wait": 188.3
+      },
+      "2026-06-13": {
+        "avg_wait": 254.94,
+        "count": 2,
+        "min_wait": 183.27,
+        "max_wait": 326.6
+      },
+      "2026-06-16": {
+        "avg_wait": 161.88,
+        "count": 1,
+        "min_wait": 161.88,
+        "max_wait": 161.88
+      },
+      "2026-06-17": {
+        "avg_wait": 185.72,
+        "count": 1,
+        "min_wait": 185.72,
+        "max_wait": 185.72
+      },
+      "2026-06-18": {
+        "avg_wait": 99.15,
+        "count": 1,
+        "min_wait": 99.15,
+        "max_wait": 99.15
+      },
+      "2026-06-19": {
+        "avg_wait": 260.99,
+        "count": 2,
+        "min_wait": 97.37,
+        "max_wait": 424.6
+      },
+      "2026-06-20": {
+        "avg_wait": 186.57,
+        "count": 1,
+        "min_wait": 186.57,
+        "max_wait": 186.57
+      },
+      "2026-06-22": {
+        "avg_wait": 23.9,
+        "count": 1,
+        "min_wait": 23.9,
+        "max_wait": 23.9
+      },
+      "2026-06-24": {
+        "avg_wait": 50.7,
+        "count": 2,
+        "min_wait": 27.67,
+        "max_wait": 73.73
+      },
+      "2026-06-25": {
+        "avg_wait": 151.87,
+        "count": 1,
+        "min_wait": 151.87,
+        "max_wait": 151.87
+      }
+    },
+    "VA/NCT > OCT/IOL": {
+      "2026-04-01": {
+        "avg_wait": 113.27,
+        "count": 6,
+        "min_wait": 54.12,
+        "max_wait": 188.0
+      },
+      "2026-04-02": {
+        "avg_wait": 171.73,
+        "count": 1,
+        "min_wait": 171.73,
+        "max_wait": 171.73
+      },
+      "2026-04-03": {
+        "avg_wait": 213.76,
+        "count": 4,
+        "min_wait": 50.63,
+        "max_wait": 323.97
+      },
+      "2026-04-04": {
+        "avg_wait": 176.98,
+        "count": 2,
+        "min_wait": 148.13,
+        "max_wait": 205.83
+      },
+      "2026-04-07": {
+        "avg_wait": 138.0,
+        "count": 3,
+        "min_wait": 62.63,
+        "max_wait": 205.48
+      },
+      "2026-04-08": {
+        "avg_wait": 181.52,
+        "count": 5,
+        "min_wait": 83.07,
+        "max_wait": 328.2
+      },
+      "2026-04-09": {
+        "avg_wait": 261.5,
+        "count": 4,
+        "min_wait": 158.7,
+        "max_wait": 297.52
+      },
+      "2026-04-10": {
+        "avg_wait": 145.87,
+        "count": 4,
+        "min_wait": 94.98,
+        "max_wait": 220.32
+      },
+      "2026-04-16": {
+        "avg_wait": 83.88,
+        "count": 3,
+        "min_wait": 46.57,
+        "max_wait": 158.37
+      },
+      "2026-04-20": {
+        "avg_wait": 79.66,
+        "count": 2,
+        "min_wait": 41.27,
+        "max_wait": 118.05
+      },
+      "2026-04-21": {
+        "avg_wait": 176.67,
+        "count": 1,
+        "min_wait": 176.67,
+        "max_wait": 176.67
+      },
+      "2026-04-22": {
+        "avg_wait": 225.5,
+        "count": 4,
+        "min_wait": 134.27,
+        "max_wait": 277.48
+      },
+      "2026-04-23": {
+        "avg_wait": 153.34,
+        "count": 4,
+        "min_wait": 36.95,
+        "max_wait": 218.23
+      },
+      "2026-04-24": {
+        "avg_wait": 148.11,
+        "count": 4,
+        "min_wait": 44.85,
+        "max_wait": 271.72
+      },
+      "2026-04-25": {
+        "avg_wait": 116.19,
+        "count": 3,
+        "min_wait": 95.8,
+        "max_wait": 128.25
+      },
+      "2026-04-27": {
+        "avg_wait": 161.95,
+        "count": 1,
+        "min_wait": 161.95,
+        "max_wait": 161.95
+      },
+      "2026-04-28": {
+        "avg_wait": 214.38,
+        "count": 6,
+        "min_wait": 99.88,
+        "max_wait": 277.53
+      },
+      "2026-04-29": {
+        "avg_wait": 190.44,
+        "count": 2,
+        "min_wait": 189.87,
+        "max_wait": 191.02
+      },
+      "2026-04-30": {
+        "avg_wait": 271.32,
+        "count": 3,
+        "min_wait": 164.93,
+        "max_wait": 381.07
+      },
+      "2026-05-01": {
+        "avg_wait": 164.27,
+        "count": 3,
+        "min_wait": 106.37,
+        "max_wait": 195.82
+      },
+      "2026-05-02": {
+        "avg_wait": 119.3,
+        "count": 4,
+        "min_wait": 37.02,
+        "max_wait": 175.75
+      },
+      "2026-05-06": {
+        "avg_wait": 267.56,
+        "count": 4,
+        "min_wait": 90.13,
+        "max_wait": 416.08
+      },
+      "2026-05-07": {
+        "avg_wait": 104.76,
+        "count": 3,
+        "min_wait": 18.15,
+        "max_wait": 171.03
+      },
+      "2026-05-08": {
+        "avg_wait": 75.5,
+        "count": 1,
+        "min_wait": 75.5,
+        "max_wait": 75.5
+      },
+      "2026-05-09": {
+        "avg_wait": 126.97,
+        "count": 1,
+        "min_wait": 126.97,
+        "max_wait": 126.97
+      },
+      "2026-05-11": {
+        "avg_wait": 176.22,
+        "count": 4,
+        "min_wait": 41.72,
+        "max_wait": 255.32
+      },
+      "2026-05-12": {
+        "avg_wait": 134.11,
+        "count": 3,
+        "min_wait": 108.52,
+        "max_wait": 149.12
+      },
+      "2026-05-14": {
+        "avg_wait": 88.76,
+        "count": 3,
+        "min_wait": 5.05,
+        "max_wait": 199.1
+      },
+      "2026-05-15": {
+        "avg_wait": 104.23,
+        "count": 5,
+        "min_wait": 26.52,
+        "max_wait": 176.75
+      },
+      "2026-05-16": {
+        "avg_wait": 188.44,
+        "count": 2,
+        "min_wait": 151.08,
+        "max_wait": 225.8
+      },
+      "2026-05-18": {
+        "avg_wait": 93.91,
+        "count": 5,
+        "min_wait": 25.92,
+        "max_wait": 217.17
+      },
+      "2026-05-19": {
+        "avg_wait": 139.34,
+        "count": 6,
+        "min_wait": 68.17,
+        "max_wait": 288.5
+      },
+      "2026-05-20": {
+        "avg_wait": 181.4,
+        "count": 2,
+        "min_wait": 141.8,
+        "max_wait": 221.0
+      },
+      "2026-05-21": {
+        "avg_wait": 83.69,
+        "count": 2,
+        "min_wait": 69.67,
+        "max_wait": 97.72
+      },
+      "2026-05-22": {
+        "avg_wait": 106.56,
+        "count": 2,
+        "min_wait": 81.07,
+        "max_wait": 132.05
+      },
+      "2026-05-23": {
+        "avg_wait": 94.88,
+        "count": 2,
+        "min_wait": 81.98,
+        "max_wait": 107.77
+      },
+      "2026-05-25": {
+        "avg_wait": 156.4,
+        "count": 3,
+        "min_wait": 51.8,
+        "max_wait": 337.92
+      },
+      "2026-05-26": {
+        "avg_wait": 125.42,
+        "count": 1,
+        "min_wait": 125.42,
+        "max_wait": 125.42
+      },
+      "2026-05-27": {
+        "avg_wait": 71.79,
+        "count": 5,
+        "min_wait": 50.45,
+        "max_wait": 97.48
+      },
+      "2026-05-28": {
+        "avg_wait": 71.48,
+        "count": 1,
+        "min_wait": 71.48,
+        "max_wait": 71.48
+      },
+      "2026-05-29": {
+        "avg_wait": 162.49,
+        "count": 3,
+        "min_wait": 40.9,
+        "max_wait": 336.28
+      },
+      "2026-05-30": {
+        "avg_wait": 120.56,
+        "count": 3,
+        "min_wait": 66.47,
+        "max_wait": 159.87
+      },
+      "2026-06-02": {
+        "avg_wait": 117.78,
+        "count": 2,
+        "min_wait": 94.5,
+        "max_wait": 141.05
+      },
+      "2026-06-05": {
+        "avg_wait": 1.38,
+        "count": 1,
+        "min_wait": 1.38,
+        "max_wait": 1.38
+      },
+      "2026-06-06": {
+        "avg_wait": 134.41,
+        "count": 3,
+        "min_wait": 122.73,
+        "max_wait": 142.68
+      },
+      "2026-06-09": {
+        "avg_wait": 46.12,
+        "count": 2,
+        "min_wait": 28.83,
+        "max_wait": 63.42
+      },
+      "2026-06-10": {
+        "avg_wait": 219.01,
+        "count": 9,
+        "min_wait": 77.78,
+        "max_wait": 412.38
+      },
+      "2026-06-11": {
+        "avg_wait": 271.69,
+        "count": 5,
+        "min_wait": 100.8,
+        "max_wait": 405.82
+      },
+      "2026-06-12": {
+        "avg_wait": 112.35,
+        "count": 7,
+        "min_wait": 39.35,
+        "max_wait": 171.62
+      },
+      "2026-06-13": {
+        "avg_wait": 90.15,
+        "count": 5,
+        "min_wait": 32.75,
+        "max_wait": 173.58
+      },
+      "2026-06-15": {
+        "avg_wait": 176.27,
+        "count": 5,
+        "min_wait": 79.23,
+        "max_wait": 260.5
+      },
+      "2026-06-16": {
+        "avg_wait": 131.92,
+        "count": 4,
+        "min_wait": 92.85,
+        "max_wait": 190.48
+      },
+      "2026-06-17": {
+        "avg_wait": 222.67,
+        "count": 3,
+        "min_wait": 161.73,
+        "max_wait": 331.22
+      },
+      "2026-06-18": {
+        "avg_wait": 108.39,
+        "count": 2,
+        "min_wait": 107.38,
+        "max_wait": 109.4
+      },
+      "2026-06-19": {
+        "avg_wait": 150.75,
+        "count": 5,
+        "min_wait": 118.65,
+        "max_wait": 194.53
+      },
+      "2026-06-20": {
+        "avg_wait": 170.79,
+        "count": 3,
+        "min_wait": 86.8,
+        "max_wait": 257.7
+      },
+      "2026-06-23": {
+        "avg_wait": 125.73,
+        "count": 2,
+        "min_wait": 49.52,
+        "max_wait": 201.93
+      },
+      "2026-06-24": {
+        "avg_wait": 131.15,
+        "count": 5,
+        "min_wait": 26.83,
+        "max_wait": 213.87
+      },
+      "2026-06-25": {
+        "avg_wait": 52.77,
+        "count": 2,
+        "min_wait": 39.07,
+        "max_wait": 66.47
+      }
+    },
+    "VA/NCT > OCT/HVF/IOL": {
+      "2026-04-03": {
+        "avg_wait": 282.07,
+        "count": 1,
+        "min_wait": 282.07,
+        "max_wait": 282.07
+      },
+      "2026-04-08": {
+        "avg_wait": 328.2,
+        "count": 1,
+        "min_wait": 328.2,
+        "max_wait": 328.2
+      },
+      "2026-04-21": {
+        "avg_wait": 176.67,
+        "count": 1,
+        "min_wait": 176.67,
+        "max_wait": 176.67
+      },
+      "2026-04-22": {
+        "avg_wait": 270.47,
+        "count": 1,
+        "min_wait": 270.47,
+        "max_wait": 270.47
+      },
+      "2026-04-28": {
+        "avg_wait": 277.53,
+        "count": 1,
+        "min_wait": 277.53,
+        "max_wait": 277.53
+      },
+      "2026-04-30": {
+        "avg_wait": 173.95,
+        "count": 1,
+        "min_wait": 173.95,
+        "max_wait": 173.95
+      },
+      "2026-05-06": {
+        "avg_wait": 176.0,
+        "count": 1,
+        "min_wait": 176.0,
+        "max_wait": 176.0
+      },
+      "2026-05-11": {
+        "avg_wait": 243.0,
+        "count": 2,
+        "min_wait": 230.67,
+        "max_wait": 255.32
+      },
+      "2026-05-14": {
+        "avg_wait": 199.1,
+        "count": 1,
+        "min_wait": 199.1,
+        "max_wait": 199.1
+      },
+      "2026-05-18": {
+        "avg_wait": 80.57,
+        "count": 1,
+        "min_wait": 80.57,
+        "max_wait": 80.57
+      },
+      "2026-05-21": {
+        "avg_wait": 97.72,
+        "count": 1,
+        "min_wait": 97.72,
+        "max_wait": 97.72
+      },
+      "2026-05-22": {
+        "avg_wait": 132.05,
+        "count": 1,
+        "min_wait": 132.05,
+        "max_wait": 132.05
+      },
+      "2026-06-02": {
+        "avg_wait": 94.5,
+        "count": 1,
+        "min_wait": 94.5,
+        "max_wait": 94.5
+      },
+      "2026-06-06": {
+        "avg_wait": 137.82,
+        "count": 1,
+        "min_wait": 137.82,
+        "max_wait": 137.82
+      },
+      "2026-06-10": {
+        "avg_wait": 412.38,
+        "count": 1,
+        "min_wait": 412.38,
+        "max_wait": 412.38
+      },
+      "2026-06-11": {
+        "avg_wait": 263.23,
+        "count": 1,
+        "min_wait": 263.23,
+        "max_wait": 263.23
+      },
+      "2026-06-20": {
+        "avg_wait": 186.57,
+        "count": 1,
+        "min_wait": 186.57,
+        "max_wait": 186.57
+      },
+      "2026-06-24": {
+        "avg_wait": 110.05,
+        "count": 1,
+        "min_wait": 110.05,
+        "max_wait": 110.05
+      }
+    }
+  },
+  "pathway_monthly": {
+    "VA/NCT > HVF": {
+      "2026-04": {
+        "avg_wait": 47.36,
+        "total_patients": 1272,
+        "min_wait": 0.15,
+        "max_wait": 326.33
+      },
+      "2026-05": {
+        "avg_wait": 42.49,
+        "total_patients": 1315,
+        "min_wait": 0.13,
+        "max_wait": 439.18
+      },
+      "2026-06": {
+        "avg_wait": 48.76,
+        "total_patients": 1109,
+        "min_wait": 0.07,
+        "max_wait": 424.6
+      }
+    },
+    "VA/NCT > IOL": {
+      "2026-04": {
+        "avg_wait": 98.27,
+        "total_patients": 599,
+        "min_wait": 0.13,
+        "max_wait": 436.45
+      },
+      "2026-05": {
+        "avg_wait": 75.17,
+        "total_patients": 606,
+        "min_wait": 0.12,
+        "max_wait": 521.43
+      },
+      "2026-06": {
+        "avg_wait": 88.77,
+        "total_patients": 454,
+        "min_wait": 0.1,
+        "max_wait": 424.45
+      }
+    },
+    "VA/NCT > OCT": {
+      "2026-04": {
+        "avg_wait": 89.46,
+        "total_patients": 1482,
+        "min_wait": 0.17,
+        "max_wait": 521.48
+      },
+      "2026-05": {
+        "avg_wait": 82.02,
+        "total_patients": 1672,
+        "min_wait": 0.07,
+        "max_wait": 416.08
+      },
+      "2026-06": {
+        "avg_wait": 82.66,
+        "total_patients": 1247,
+        "min_wait": 0.07,
+        "max_wait": 480.83
+      }
+    },
+    "VA/NCT > HVF/OCT": {
+      "2026-04": {
+        "avg_wait": 133.74,
+        "total_patients": 309,
+        "min_wait": 16.55,
+        "max_wait": 340.95
+      },
+      "2026-05": {
+        "avg_wait": 119.89,
+        "total_patients": 322,
+        "min_wait": 2.63,
+        "max_wait": 439.18
+      },
+      "2026-06": {
+        "avg_wait": 120.65,
+        "total_patients": 244,
+        "min_wait": 0.22,
+        "max_wait": 376.3
+      }
+    },
+    "VA/NCT > HVF/IOL": {
+      "2026-04": {
+        "avg_wait": 162.49,
+        "total_patients": 45,
+        "min_wait": 54.12,
+        "max_wait": 328.2
+      },
+      "2026-05": {
+        "avg_wait": 142.83,
+        "total_patients": 23,
+        "min_wait": 40.2,
+        "max_wait": 365.57
+      },
+      "2026-06": {
+        "avg_wait": 155.77,
+        "total_patients": 26,
+        "min_wait": 0.62,
+        "max_wait": 424.6
+      }
+    },
+    "VA/NCT > OCT/IOL": {
+      "2026-04": {
+        "avg_wait": 172.56,
+        "total_patients": 62,
+        "min_wait": 36.95,
+        "max_wait": 381.07
+      },
+      "2026-05": {
+        "avg_wait": 131.49,
+        "total_patients": 68,
+        "min_wait": 5.05,
+        "max_wait": 416.08
+      },
+      "2026-06": {
+        "avg_wait": 151.87,
+        "total_patients": 65,
+        "min_wait": 1.38,
+        "max_wait": 412.38
+      }
+    },
+    "VA/NCT > OCT/HVF/IOL": {
+      "2026-04": {
+        "avg_wait": 251.48,
+        "total_patients": 6,
+        "min_wait": 173.95,
+        "max_wait": 328.2
+      },
+      "2026-05": {
+        "avg_wait": 167.35,
+        "total_patients": 7,
+        "min_wait": 80.57,
+        "max_wait": 255.32
+      },
+      "2026-06": {
+        "avg_wait": 200.76,
+        "total_patients": 6,
+        "min_wait": 94.5,
+        "max_wait": 412.38
+      }
+    }
+  },
+  "busiest_days": {
+    "VA/NCT > HVF": {
+      "pathway": "VA/NCT > HVF",
+      "busiest_date": "2026-04-29",
+      "patient_count": 94,
+      "avg_wait_minutes": 98.25,
+      "min_wait": 5.6,
+      "max_wait": 322.2
+    },
+    "VA/NCT > IOL": {
+      "pathway": "VA/NCT > IOL",
+      "busiest_date": "2026-06-10",
+      "patient_count": 48,
+      "avg_wait_minutes": 125.88,
+      "min_wait": 12.67,
+      "max_wait": 412.38
+    },
+    "VA/NCT > OCT": {
+      "pathway": "VA/NCT > OCT",
+      "busiest_date": "2026-05-11",
+      "patient_count": 115,
+      "avg_wait_minutes": 95.71,
+      "min_wait": 8.4,
+      "max_wait": 349.12
+    },
+    "VA/NCT > HVF/OCT": {
+      "pathway": "VA/NCT > HVF/OCT",
+      "busiest_date": "2026-04-08",
+      "patient_count": 35,
+      "avg_wait_minutes": 126.04,
+      "min_wait": 33.5,
+      "max_wait": 214.37
+    },
+    "VA/NCT > HVF/IOL": {
+      "pathway": "VA/NCT > HVF/IOL",
+      "busiest_date": "2026-04-30",
+      "patient_count": 5,
+      "avg_wait_minutes": 134.59,
+      "min_wait": 72.75,
+      "max_wait": 209.75
+    },
+    "VA/NCT > OCT/IOL": {
+      "pathway": "VA/NCT > OCT/IOL",
+      "busiest_date": "2026-06-10",
+      "patient_count": 9,
+      "avg_wait_minutes": 219.01,
+      "min_wait": 77.78,
+      "max_wait": 412.38
+    },
+    "VA/NCT > OCT/HVF/IOL": {
+      "pathway": "VA/NCT > OCT/HVF/IOL",
+      "busiest_date": "2026-05-11",
+      "patient_count": 2,
+      "avg_wait_minutes": 243.0,
+      "min_wait": 230.67,
+      "max_wait": 255.32
+    }
+  },
+  "pathways": [
+    "VA/NCT > HVF",
+    "VA/NCT > IOL",
+    "VA/NCT > OCT",
+    "VA/NCT > HVF/OCT",
+    "VA/NCT > HVF/IOL",
+    "VA/NCT > OCT/IOL",
+    "VA/NCT > OCT/HVF/IOL"
+  ],
+  "monthly_service_counts": [
+    {
+      "month": "2026-04",
+      "services": {
+        "Amp/SP.": 6,
+        "Ant.Seg.": 33,
+        "AutoR": 1639,
+        "Autorefraction": 979,
+        "CCT": 132,
+        "CCT (Casia2)": 186,
+        "CCT (NT-53P)": 66,
+        "Checkup4": 20,
+        "Color": 117,
+        "Color vision": 94,
+        "Color vision 15 Hue": 1,
+        "Confoscan": 132,
+        "Contrast": 1,
+        "DIMS": 1,
+        "Doctor": 14,
+        "ERG": 19,
+        "Flare cell": 1,
+        "HRT III": 18,
+        "HVF": 48,
+        "HVF01": 310,
+        "HVF02": 313,
+        "HVF03": 293,
+        "HVF04": 265,
+        "HVF05": 234,
+        "Hesschart": 4,
+        "High Res.": 15,
+        "IOL (A-Scan)": 20,
+        "IOLMaster": 701,
+        "K": 839,
+        "Keratograph": 38,
+        "Kinetic": 9,
+        "Lancaster": 2,
+        "MAIA": 4,
+        "Muscle clinic": 5,
+        "OCT (Cirrus)": 1723,
+        "OCT01": 2,
+        "Pentacam": 32,
+        "Red glass": 53,
+        "S-cone ERG": 5,
+        "SSo": 6,
+        "Sensory": 86,
+        "Stereo ที่ไกล": 3,
+        "Sweep VEP": 2,
+        "U/S(B-Scan)": 27,
+        "VA Picture": 34,
+        "VA picture": 78,
+        "VA รถนั่ง": 1455,
+        "VA/NCT": 12117,
+        "VEP": 16,
+        "VF เล็ก": 60,
+        "iol": 17,
+        "mfERG": 9,
+        "print ผลไปโรงพยาบาลอื่น": 5,
+        "refraction clinic": 15,
+        "ขนาดแว่นเดิม": 100,
+        "คำนวณToric": 132,
+        "ตรวจ ก.พ.": 1,
+        "ตรวจสุขภาพชั้น 4": 4,
+        "ตรวจสุขภาพนักศีกษา": 3,
+        "ลองแว่น": 284,
+        "ลองแว่น prism": 1,
+        "อาชีวอนามัย": 41,
+        "โครงการวิจัยถ่ายภาพ": 1,
+        "โครงการแว่นตาฟรี": 7
+      },
+      "machines": {
+        "VA/NCT": 12117,
+        "HVF": 1463,
+        "IOL": 721,
+        "OCT": 1723
+      },
+      "total": 22878,
+      "days": 23
+    },
+    {
+      "month": "2026-05",
+      "services": {
+        "Amp/SP.": 6,
+        "Ant.Seg.": 22,
+        "Anterior Segment Photo": 4,
+        "AutoR": 1892,
+        "Autorefraction": 989,
+        "CCT": 172,
+        "CCT (Casia2)": 197,
+        "CCT (NT-53P)": 62,
+        "Checkup4": 45,
+        "Color": 158,
+        "Color vision": 80,
+        "Color vision 15 Hue": 4,
+        "Confoscan": 151,
+        "Contact lens clinic": 14,
+        "Contrast": 3,
+        "Doctor": 12,
+        "EOG": 1,
+        "ERG": 27,
+        "FAF 200degrees": 2,
+        "FFA 200degrees": 2,
+        "FFA+ICG HRA": 1,
+        "Flare cell": 1,
+        "Fundus / FAF 200degrees": 3,
+        "HRT III": 21,
+        "HVF": 70,
+        "HVF01": 325,
+        "HVF02": 340,
+        "HVF03": 304,
+        "HVF04": 275,
+        "HVF05": 179,
+        "Hesschart": 1,
+        "High Res.": 27,
+        "IOL (A-Scan)": 27,
+        "IOLMaster": 731,
+        "K": 942,
+        "Keratograph": 35,
+        "Kinetic": 8,
+        "Lipiview": 3,
+        "MAIA": 4,
+        "OCT (Cirrus)": 1910,
+        "OCT Macula/Disc": 1,
+        "OCT01": 32,
+        "OCTA": 1,
+        "PREPARE 2": 1,
+        "Pentacam": 45,
+        "Red glass": 74,
+        "SSo": 12,
+        "Sensory": 60,
+        "Stereo ที่ไกล": 3,
+        "Sweep VEP": 3,
+        "U/S(B-Scan)": 36,
+        "VA Picture": 69,
+        "VA picture": 98,
+        "VA รถนั่ง": 1649,
+        "VA/NCT": 13088,
+        "VAรถนั่ง": 5,
+        "VEP": 19,
+        "VF เล็ก": 54,
+        "iol": 28,
+        "mfERG": 4,
+        "print ผลไปโรงพยาบาลอื่น": 4,
+        "refraction clinic": 27,
+        "ขนาดแว่นเดิม": 78,
+        "คำนวณToric": 169,
+        "ตรวจ ก.พ.": 1,
+        "ตรวจสุขภาพชั้น 4": 9,
+        "ตรวจสุขภาพนักศีกษา": 1,
+        "ตรวจสุขภาพนักศีกษาPN": 1,
+        "ตรวจสุขภาพประกันสังคม": 6,
+        "ลองแว่น": 268,
+        "อาชีวอนามัย": 30,
+        "โครงการวิจัยถ่ายภาพ": 3,
+        "โครงการแว่น stainless": 7,
+        "โครงการแว่นตาฟรี": 11
+      },
+      "machines": {
+        "VA/NCT": 13088,
+        "HVF": 1493,
+        "IOL": 758,
+        "OCT": 1910
+      },
+      "total": 24947,
+      "days": 26
+    },
+    {
+      "month": "2026-06",
+      "services": {
+        "Amp/SP.": 3,
+        "Ant.Seg.": 12,
+        "Anterior Segment Photo": 30,
+        "AutoR": 1513,
+        "Autorefraction": 764,
+        "CCT": 130,
+        "CCT (Casia2)": 171,
+        "CCT (NT-53P)": 41,
+        "Checkup4": 35,
+        "Color": 112,
+        "Color vision": 70,
+        "Confoscan": 140,
+        "Contact lens clinic": 2,
+        "Contrast": 2,
+        "DIMS": 1,
+        "Dilate": 21,
+        "ERG": 13,
+        "FAF 200degrees": 81,
+        "FFA 200degrees": 8,
+        "FFA HRA": 5,
+        "FFA+ICG": 3,
+        "FFA+ICG HRA": 3,
+        "Flare cell": 2,
+        "Fundus / FAF 200degrees": 587,
+        "Fundus 200 degrees": 161,
+        "Fundus 45degrees": 121,
+        "HRT III": 18,
+        "HVF": 52,
+        "HVF01": 272,
+        "HVF02": 270,
+        "HVF03": 252,
+        "HVF04": 220,
+        "HVF05": 210,
+        "High Res.": 13,
+        "IOL (A-Scan)": 22,
+        "IOLMaster": 564,
+        "IR+Red free+FAF HRA": 24,
+        "K": 743,
+        "Keratograph": 27,
+        "Kinetic": 14,
+        "Lancaster": 1,
+        "Lipiview": 1,
+        "MAIA": 8,
+        "OCT (Cirrus)": 1472,
+        "OCT Macula/Disc": 2671,
+        "OCT01": 31,
+        "OCTA": 20,
+        "Pentacam": 26,
+        "Red glass": 36,
+        "SSo": 9,
+        "Sensory": 38,
+        "Stereo Disc": 1,
+        "Stereo ที่ไกล": 1,
+        "Sweep VEP": 5,
+        "U/S(B-Scan)": 29,
+        "VA Picture": 42,
+        "VA picture": 84,
+        "VA รถนั่ง": 1550,
+        "VA/NCT": 9735,
+        "VEP": 8,
+        "VF เล็ก": 48,
+        "mfERG": 2,
+        "print ผลไปโรงพยาบาลอื่น": 7,
+        "refraction clinic": 10,
+        "ขนาดแว่นเดิม": 55,
+        "คำนวณToric": 112,
+        "ตรวจสุขภาพชั้น 4": 9,
+        "ตรวจสุขภาพนักศีกษา": 77,
+        "ตรวจสุขภาพประกันสังคม": 14,
+        "ถ่ายภาพนิ่ง/VDO": 4,
+        "ลองแว่น": 209,
+        "อาชีวอนามัย": 39,
+        "โครงการแว่น stainless": 5,
+        "โครงการแว่นตาฟรี": 5
+      },
+      "machines": {
+        "VA/NCT": 9735,
+        "HVF": 1276,
+        "IOL": 586,
+        "OCT": 1472
+      },
+      "total": 23096,
+      "days": 22
+    }
+  ]
+}

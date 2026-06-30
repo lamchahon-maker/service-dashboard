@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Analytics Dashboard | ระบบวิเคราะห์ข้อมูลการให้บริการ</title>
+    <meta name="description" content="แดชบอร์ดวิเคราะห์ข้อมูลการเข้ารับบริการเครื่องมือและระยะเวลารอคอย">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="header-content">
+            <div class="logo-group">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1>Service Analytics</h1>
+                    <p class="subtitle">ระบบวิเคราะห์ข้อมูลการให้บริการ</p>
+                </div>
+            </div>
+            <div class="header-controls">
+                <div class="date-range-badge" id="date-range-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    <span id="date-range-text">Loading...</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Filter Bar -->
+        <section class="filter-bar" id="filter-bar">
+            <div class="filter-group">
+                <label for="month-select">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    เดือน
+                </label>
+                <select id="month-select">
+                    <option value="all">ทุกเดือน</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="machine-select">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    เครื่องมือ
+                </label>
+                <select id="machine-select">
+                    <option value="all">ทุกเครื่องมือ</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="pathway-select">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    เส้นทางบริการ
+                </label>
+                <select id="pathway-select">
+                    <option value="all">ทุกเส้นทาง</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- KPI Cards -->
+        <section class="kpi-grid" id="kpi-grid">
+            <div class="kpi-card" id="kpi-total-visits">
+                <div class="kpi-icon kpi-icon-blue">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <div class="kpi-info">
+                    <span class="kpi-value" id="kpi-total-value">-</span>
+                    <span class="kpi-label">รายการบริการทั้งหมด</span>
+                </div>
+            </div>
+            <div class="kpi-card" id="kpi-unique-days">
+                <div class="kpi-icon kpi-icon-purple">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                </div>
+                <div class="kpi-info">
+                    <span class="kpi-value" id="kpi-days-value">-</span>
+                    <span class="kpi-label">จำนวนวันให้บริการ</span>
+                </div>
+            </div>
+            <div class="kpi-card" id="kpi-avg-daily">
+                <div class="kpi-icon kpi-icon-teal">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                </div>
+                <div class="kpi-info">
+                    <span class="kpi-value" id="kpi-avg-daily-value">-</span>
+                    <span class="kpi-label">เฉลี่ยต่อวัน</span>
+                </div>
+            </div>
+            <div class="kpi-card" id="kpi-busiest">
+                <div class="kpi-icon kpi-icon-amber">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div class="kpi-info">
+                    <span class="kpi-value" id="kpi-busiest-value">-</span>
+                    <span class="kpi-label">วันที่ยุ่งที่สุด</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Row 1 -->
+        <section class="charts-row">
+            <div class="chart-card chart-card-wide" id="daily-chart-card">
+                <div class="chart-header">
+                    <h2>จำนวนผู้เข้ารับบริการรายวัน</h2>
+                    <span class="chart-badge" id="daily-chart-badge">ทุกเครื่องมือ</span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="dailyChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Row 2 -->
+        <section class="charts-row charts-row-2col">
+            <div class="chart-card" id="machine-pie-card">
+                <div class="chart-header">
+                    <h2>สัดส่วนการใช้เครื่องมือ</h2>
+                </div>
+                <div class="chart-container chart-container-square">
+                    <canvas id="machinePieChart"></canvas>
+                </div>
+            </div>
+            <div class="chart-card" id="pathway-bar-card">
+                <div class="chart-header">
+                    <h2>ระยะเวลารอเฉลี่ย (นาที)</h2>
+                    <span class="chart-badge" id="pathway-chart-badge">ทุกเดือน</span>
+                </div>
+                <div class="chart-container chart-container-square">
+                    <canvas id="pathwayBarChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pathway Wait Times Chart -->
+        <section class="charts-row">
+            <div class="chart-card chart-card-wide" id="pathway-trend-card">
+                <div class="chart-header">
+                    <h2>แนวโน้มเวลารอรายวัน (เส้นทางบริการ)</h2>
+                    <span class="chart-badge" id="pathway-trend-badge">ทุกเส้นทาง</span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="pathwayTrendChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Tables -->
+        <section class="charts-row charts-row-2col">
+            <!-- Busiest Day Table -->
+            <div class="chart-card" id="busiest-table-card">
+                <div class="chart-header">
+                    <h2>วันที่มีผู้เข้ารับบริการเยอะที่สุด</h2>
+                </div>
+                <div class="table-container">
+                    <table id="busiest-table">
+                        <thead>
+                            <tr>
+                                <th>เส้นทาง</th>
+                                <th>วันที่</th>
+                                <th>จำนวน</th>
+                                <th>รอเฉลี่ย</th>
+                                <th>รอต่ำสุด</th>
+                                <th>รอสูงสุด</th>
+                            </tr>
+                        </thead>
+                        <tbody id="busiest-table-body"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Pathway Wait Time Table -->
+            <div class="chart-card" id="pathway-table-card">
+                <div class="chart-header" style="justify-content: space-between; display: flex; align-items: center; flex-wrap: wrap; gap: 10px;">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <h2>ระยะเวลาการรอเฉลี่ยตามเส้นทางบริการ (Pathway)</h2>
+                        <span class="chart-badge" id="pathway-table-badge">ทุกเดือน</span>
+                    </div>
+                    <div class="export-controls" style="display: flex; gap: 8px;">
+                        <button onclick="exportPathwayTable('csv')" style="background: rgba(99,102,241,0.1); border: 1px solid rgba(99,102,241,0.3); color: #818cf8; padding: 4px 12px; border-radius: 6px; cursor: pointer; font-family: 'Inter', sans-serif; font-size: 0.85rem; display: flex; align-items: center; gap: 6px;">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+                            CSV
+                        </button>
+                        <button onclick="exportPathwayTable('excel')" style="background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.3); color: #34d399; padding: 4px 12px; border-radius: 6px; cursor: pointer; font-family: 'Inter', sans-serif; font-size: 0.85rem; display: flex; align-items: center; gap: 6px;">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+                            Excel
+                        </button>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table id="pathway-table">
+                        <thead>
+                            <tr>
+                                <th>ลำดับ</th>
+                                <th>เส้นทางบริการ (Pathway)</th>
+                                <th>จำนวนคนไข้</th>
+                                <th>รอเฉลี่ย (นาที)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="pathway-table-body"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Monthly Service Detail Table -->
+        <section class="charts-row">
+            <div class="chart-card chart-card-wide" id="monthly-detail-card">
+                <div class="chart-header">
+                    <h2>สรุปจำนวนผู้เข้ารับบริการรายเดือน</h2>
+                </div>
+                <div class="table-container table-scroll">
+                    <table id="monthly-detail-table">
+                        <thead id="monthly-detail-head"></thead>
+                        <tbody id="monthly-detail-body"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Service Detail Table -->
+        <section class="charts-row">
+            <div class="chart-card chart-card-wide" id="detail-table-card">
+                <div class="chart-header">
+                    <h2>รายละเอียดการเข้ารับบริการรายวัน</h2>
+                    <span class="chart-badge" id="detail-table-badge">ทุกเครื่องมือ</span>
+                </div>
+                <div class="table-container table-scroll">
+                    <table id="detail-table">
+                        <thead id="detail-table-head"></thead>
+                        <tbody id="detail-table-body"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Service Analytics Dashboard &copy; 2026 &mdash; ข้อมูลจาก Admin Analytics</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
